@@ -1,0 +1,11 @@
+# Changelog
+
+## 0.1.0
+
+- First version, made for Survival Log 1.2.24806. Needs Exiled's Toolkit 0.33.0 or newer.
+- Adds the Stone Fireplace, which burns fuel and heats a room more than any heater in the game. Its fire sinks as the fuel runs low.
+- Adds the Wall Heater, an electric heater that hangs on the wall.
+- Adds the Rocking Chair, which rocks while you relax in it.
+- Adds the Log Sofa, a two-seat sofa you can relax or nap on.
+- Adds the Fur Rug, which you can nap on.
+- You can craft every piece except the fireplace in any of the game's 8 colors, or dye it later.
