@@ -1,12 +1,11 @@
 # Cozy Cabin
 
-Adds five pieces of cabin furniture to Survival Log, made as one set. Two of them heat your home.
+Adds a set of cabin furniture to Survival Log. Two of the pieces heat your home.
 
 - **Stone Fireplace**: a big fireplace with a wooden mantel. It burns fuel and heats a room more than any heater in the game.
 - **Wall Heater**: an electric heater that hangs on the wall and takes no floor space.
 - **Rocking Chair**: a wooden chair that rocks while you relax in it.
 - **Log Sofa**: a two-seat sofa made of logs, with thick cushions. You can relax or nap on it.
-- **Fur Rug**: a thick rug you can nap on.
 
 Each piece has its own model and icon. You can craft all of them except the fireplace in any of the game's 8 colors, or dye them later like other furniture.
 
@@ -27,18 +26,17 @@ These are the default settings, and you can change every number.
 - The fire only shows while the fireplace is lit. The flames sink as the last two hours of fuel burn down, and the embers glow for a while after it goes out.
 - The Wall Heater glows only while it is on and has power.
 
-## The seats and the rug
+## The seats
 
 | Piece | What you can do | What it gives |
 | --- | --- | --- |
 | Rocking Chair | Relax for an hour, once a day | 5 Morale and 10 Stamina |
 | Log Sofa | Relax for an hour, once a day | 3 Morale and 12 Stamina |
 | Log Sofa | Nap | 7 Stamina every half hour (a Sofa gives 6) |
-| Fur Rug | Nap | 6 Stamina every half hour |
 
 ## Where they go
 
-The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. The rug takes the whole spot, so nothing else can stand on it.
+The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace and the Log Sofa each take a medium floor spot, like a Sofa.
 
 ## Getting them
 
@@ -51,11 +49,10 @@ The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. Th
 | Wall Heater | 3 | 1 Fine Sheet Metal, 1 Iron Rod, 2 Electronic Components, 2 Electrical Wire | 40 | 2 |
 | Rocking Chair | 3 | 3 Wood Strip, 1 Wooden Plank, 1 Bandage | 50 | 1 |
 | Log Sofa | 3 | 3 Wood Strip, 3 Wooden Plank, 3 Bandage | 80 | 1 |
-| Fur Rug | 2 | 4 Bandage, 2 Waste Plastic | 40 | 1 |
 
 You can change all of this. Taking a piece down gives back about half of its materials by default.
 
-**Test buttons**: with Cheat Menu installed, its Mod tests tab gets two buttons. **Show pieces** lists the numbers each piece is using. **Unlock the recipes now** unlocks all five recipes right away.
+**Test buttons**: with Cheat Menu installed, its Mod tests tab gets two buttons. **Show pieces** lists the numbers each piece is using. **Unlock the recipes now** unlocks all the recipes right away.
 
 ## Settings
 
@@ -70,7 +67,6 @@ The game saves each piece as regular furniture, and the mod turns it back when t
 | Stone Fireplace | Heating Stove |
 | Wall Heater | Electric Heater |
 | Rocking Chair, Log Sofa | Sofa |
-| Fur Rug | Yoga Mat |
 
 ## Uninstall
 
@@ -86,7 +82,7 @@ The mod comes in English and Chinese.
 
 ## Requirements
 
-- Survival Log 1.2.24806.
+- Survival Log 1.2.25264.
 - BepInEx for Survival Log.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.33.0 or newer. Cozy Cabin does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. What each piece is made from and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.

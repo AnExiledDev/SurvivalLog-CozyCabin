@@ -12,7 +12,8 @@ namespace CozyCabin.Adapters;
 /// packed-furniture saves are hooked after they write their ids; the load is hooked where the game gathers a chapter's
 /// saves before creating them; moving furniture between chapters clones a save without its name, so the clone gets the
 /// marker back. AgentManager.SaveGame keeps the chapter's list from the last load when no agent is alive at all, and
-/// that list holds the pieces as loaded, so they are turned back into stock pieces there. Every target was checked in
+/// that list holds the pieces as loaded, so they are turned back into stock pieces there. A piece in PieceRows.Off
+/// stays the stock piece it was saved as, and loses its marker. Every target was checked in
 /// GameAssembly.dll: no relative jump or call in its first 14 bytes.
 /// </summary>
 internal static class SavePatches
@@ -84,8 +85,9 @@ internal static class SavePatches
                 if (save == null) continue;
 
                 var fields = Read(save);
+                var retired = SaveTwin.Retire(ref fields, PieceRows.Off);
 
-                if (SaveTwin.FromStock(ref fields, kinds)) Write(save, fields);
+                if (SaveTwin.FromStock(ref fields, kinds) || retired) Write(save, fields);
             }
         }
         catch (Exception ex)

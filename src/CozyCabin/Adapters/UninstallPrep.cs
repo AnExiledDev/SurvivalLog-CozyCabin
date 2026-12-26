@@ -90,7 +90,7 @@ internal static class UninstallPrep
         var shops = ShopStock.RemovePieces();
         var bought = Ledger(world._DataCollectionManager);
         var recipes = Recipes(world._ToolTableManager);
-        var saved = save == null ? 0 : Saved(save);
+        var saved = save == null ? 0 : Saved(save, PieceRows.All);
 
         if (packages + shops + bought + saved + recipes > 0)
             Log($"Uninstall prep: {packages} piece packages here and {saved} saved elsewhere turned into stock ones, {shops} shop entries removed, {bought} purchase records moved to stock pieces, {recipes} piece recipes taken off the unlocked list. Save the game, then remove CozyCabin.dll.");
@@ -173,15 +173,15 @@ internal static class UninstallPrep
 
     /// <summary>
     /// The save's copy of every place: the packages held by each thing saved there and its shop stock, the shops'
-    /// stock record, and the packages lying on the ground in the other game modes (DropItemManager.SaveGame keeps
-    /// those as they were). The place loaded now is written over from the live game when it is saved, which the sweep above
+    /// stock record, the packages lying on the ground in the other game modes (DropItemManager.SaveGame keeps
+    /// those as they were), and the packages in the trunk, the door boxes and the drawer. The place loaded now is written over from the live game when it is saved, which the sweep above
     /// has already changed.
     /// </summary>
-    private static int Saved(SaveChildData save)
+    internal static int Saved(SaveChildData save, IReadOnlyList<PieceKind> kinds)
     {
         var count = 0;
 
-        if (save._LeadingRole_k__BackingField is { } player) count += Agent(player);
+        if (save._LeadingRole_k__BackingField is { } player) count += Agent(player, kinds);
 
         if (save._ChapterAgentMap_k__BackingField is { } chapters)
             foreach (var chapter in chapters.Values)
@@ -189,28 +189,31 @@ internal static class UninstallPrep
                 if (chapter == null) continue;
 
                 foreach (var agent in chapter)
-                    if (agent != null) count += Agent(agent);
+                    if (agent != null) count += Agent(agent, kinds);
             }
 
         if (save._DropItemSaveList_k__BackingField is { } drops)
             foreach (var drop in drops)
-                if (drop != null) count += Items(drop._ItemList_k__BackingField);
+                if (drop != null) count += Items(drop._ItemList_k__BackingField, kinds);
+
+        // The vehicle trunk, the two door boxes and the workbench drawer.
+        count += Items(save._VehicleTrunkItems_k__BackingField, kinds) + Items(save._DoorBoxItems_k__BackingField, kinds) + Items(save._DoorBoxItems2_k__BackingField, kinds) + Items(save._WorkbenchDrawerItems_k__BackingField, kinds);
 
         if (save._BuildShopStockSnapshot_k__BackingField is { } snapshots)
             foreach (var stock in snapshots.Values)
-                RemoveFrom(stock);
+                RemoveFrom(stock, kinds);
 
         return count;
     }
 
-    private static int Agent(AgentSave agent)
+    private static int Agent(AgentSave agent, IReadOnlyList<PieceKind> kinds)
     {
-        RemoveFrom(agent._BuildShopStockDict_k__BackingField);
+        RemoveFrom(agent._BuildShopStockDict_k__BackingField, kinds);
 
-        return Items(agent._ItemList_k__BackingField) + Items(agent._ShredderTrayItems_k__BackingField) + Items(agent._CompressorTrayItems_k__BackingField);
+        return Items(agent._ItemList_k__BackingField, kinds) + Items(agent._ShredderTrayItems_k__BackingField, kinds) + Items(agent._CompressorTrayItems_k__BackingField, kinds);
     }
 
-    private static int Items(Il2CppItemSaves? list)
+    private static int Items(Il2CppItemSaves? list, IReadOnlyList<PieceKind> kinds)
     {
         if (list == null) return 0;
 
@@ -218,7 +221,7 @@ internal static class UninstallPrep
 
         foreach (var item in list)
         {
-            if (item == null || Uninstall.StockItem(item._ItemConfigId_k__BackingField, PieceRows.All) is not int stock) continue;
+            if (item == null || Uninstall.StockItem(item._ItemConfigId_k__BackingField, kinds) is not int stock) continue;
 
             item._ItemConfigId_k__BackingField = stock;
             count++;
@@ -227,10 +230,10 @@ internal static class UninstallPrep
         return count;
     }
 
-    private static void RemoveFrom(Il2CppStock? stock)
+    private static void RemoveFrom(Il2CppStock? stock, IReadOnlyList<PieceKind> kinds)
     {
         if (stock == null) return;
 
-        foreach (var kind in PieceRows.All) stock.Remove(kind.Ids.Furniture);
+        foreach (var kind in kinds) stock.Remove(kind.Ids.Furniture);
     }
 }

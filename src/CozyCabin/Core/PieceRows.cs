@@ -46,7 +46,7 @@ public enum Slot
 }
 
 /// <summary>
-/// The five pieces and the table rows that make them. Each row is a copy of a stock piece's with our fields changed, so
+/// The pieces and the table rows that make them. Each row is a copy of a stock piece's with our fields changed, so
 /// a piece installs, moves and comes down like any other.
 /// </summary>
 public static class PieceRows
@@ -168,7 +168,15 @@ public static class PieceRows
         Defaults = new PieceSettings("20214:4, 20003:2", CraftLevel: 2, ShopPrice: 40, ShopStock: 1, NapStamina: 6f),
     };
 
-    public static readonly IReadOnlyList<PieceKind> All = new[] { Fireplace, WallHeater, RockingChair, LogSofa, FurRug };
+    /// <summary>The pieces in the game. Every row, setting, shop listing, text line, icon and model comes from this list.</summary>
+    public static readonly IReadOnlyList<PieceKind> All = new[] { Fireplace, WallHeater, RockingChair, LogSofa };
+
+    /// <summary>
+    /// The pieces switched off. Nothing of theirs goes into the game, and a save that still holds one turns it into its
+    /// stock piece on load. Their ids and seat buttons stay taken, so no other piece may reuse them. To switch a piece
+    /// back on, move it to <see cref="All"/> and take its assets out of the Exclude in CozyCabin.csproj.
+    /// </summary>
+    public static readonly IReadOnlyList<PieceKind> Off = new[] { FurRug };
 
     /// <summary>The piece placed as this furniture, or null for any other. Asked for every piece of furniture, so it makes nothing.</summary>
     public static PieceKind? OfFurniture(int furniture)

@@ -33,10 +33,10 @@ public class UninstallTests
     {
         var recipes = Uninstall.RecipesOf(PieceRows.All).ToList();
 
-        // Five plain recipes, and eight colours of the four pieces that take dye.
-        Assert.Equal(5 + 4 * 8, recipes.Distinct().Count());
+        // Four plain recipes, and eight colours of the three pieces that take dye.
+        Assert.Equal(4 + 3 * 8, recipes.Distinct().Count());
         Assert.All(PieceRows.All, kind => Assert.Contains(kind.Ids.Recipe, recipes));
-        Assert.Contains(Dyes.Ids(PieceRows.FurRug.Ids, Dyes.All[7]).Recipe, recipes);
+        Assert.Contains(Dyes.Ids(PieceRows.LogSofa.Ids, Dyes.All[7]).Recipe, recipes);
     }
 
     [Fact]

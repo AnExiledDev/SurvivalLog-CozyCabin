@@ -82,6 +82,38 @@ public static class SaveTwin
     }
 
     /// <summary>
+    /// Leaves a switched-off piece as the stock piece it was saved as: its marker goes, and any id of its still in the
+    /// save becomes the stock one. Other pieces are left alone. False when the save holds none of these pieces.
+    /// </summary>
+    public static bool Retire(ref Fields save, IReadOnlyList<PieceKind> off)
+    {
+        var changed = false;
+
+        foreach (var kind in off)
+        {
+            if (save.AgentConfigId == kind.Ids.Furniture)
+            {
+                save.AgentConfigId = kind.Stock.Furniture;
+                changed = true;
+            }
+
+            if (save.IsBagFurniture && save.BagFurnitureConfigId == kind.Ids.Furniture)
+            {
+                save.BagFurnitureConfigId = kind.Stock.Furniture;
+                changed = true;
+            }
+
+            if (save.Name != null && save.Name.StartsWith(kind.SaveMarker, StringComparison.Ordinal))
+            {
+                save.Name = null;
+                changed = true;
+            }
+        }
+
+        return changed;
+    }
+
+    /// <summary>
     /// The pieces a save may turn back into: all but <paramref name="skipped"/>, the ones whose rows could not be added.
     /// Those stay the stock pieces they were saved as, because the game cannot create a furniture it has no row for.
     /// </summary>

@@ -74,7 +74,7 @@ public class PieceRowsTests
     [Fact]
     public void EachPieceTakesItsOwnKindOfSpot()
     {
-        Assert.Equal(new[] { 2, 4, 1, 2, 2 }, PieceRows.All.Select(kind => (int)Field(PlanOf(kind), Table.Furniture, "SlotType")));
+        Assert.Equal(new[] { 2, 4, 1, 2 }, PieceRows.All.Select(kind => (int)Field(PlanOf(kind), Table.Furniture, "SlotType")));
     }
 
     // The fireplace runs on fuel and the wall heater on power, and neither uses the other.
