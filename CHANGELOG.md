@@ -3,7 +3,8 @@
 ## 0.1.1
 
 - Made for Survival Log 1.2.25264.
-- Small fixes.
+- Fixed: the game could freeze for a moment the first time you placed a piece. The models are now made while your save loads, so the first load after you start the game takes a little longer.
+- Needs Exiled's Toolkit 0.50.0 or newer.
 
 ## 0.1.0
 
