@@ -60,8 +60,8 @@ public static class Texts
         public static readonly Phrase Name = new("Fur Rug", "毛皮地毯");
 
         public static readonly Phrase Description = new(
-            "A thick, soft fur rug. You can lie down on it for a nap.",
-            "又厚又软的毛皮地毯，可以躺在上面打个盹。");
+            "A thick, soft fur rug to lay on the floor.",
+            "铺在地上的毛皮地毯，又厚又软。");
     }
 
     /// <summary>The game's eight dye colours, as its coloured packages name them.</summary>

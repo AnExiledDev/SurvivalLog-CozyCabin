@@ -6,6 +6,7 @@ Adds a set of cabin furniture to Survival Log. Two of the pieces heat your home.
 - **Wall Heater**: an electric heater that hangs on the wall and takes no floor space.
 - **Rocking Chair**: a wooden chair that rocks while you relax in it.
 - **Log Sofa**: a two-seat sofa made of logs, with thick cushions. You can relax or nap on it.
+- **Fur Rug**: a thick rug you can walk over.
 
 Each piece has its own model and icon. You can craft all of them except the fireplace in any of the game's 8 colors, or dye them later like other furniture.
 
@@ -36,7 +37,7 @@ These are the default settings, and you can change every number.
 
 ## Where they go
 
-The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace and the Log Sofa each take a medium floor spot, like a Sofa.
+The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa.
 
 ## Getting them
 
@@ -49,6 +50,7 @@ The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. Th
 | Wall Heater | 3 | 1 Fine Sheet Metal, 1 Iron Rod, 2 Electronic Components, 2 Electrical Wire | 40 | 2 |
 | Rocking Chair | 3 | 3 Wood Strip, 1 Wooden Plank, 1 Bandage | 50 | 1 |
 | Log Sofa | 3 | 3 Wood Strip, 3 Wooden Plank, 3 Bandage | 80 | 1 |
+| Fur Rug | 2 | 4 Bandage, 2 Waste Plastic | 40 | 1 |
 
 You can change all of this. Taking a piece down gives back about half of its materials by default.
 
@@ -67,6 +69,7 @@ The game saves each piece as regular furniture, and the mod turns it back when t
 | Stone Fireplace | Heating Stove |
 | Wall Heater | Electric Heater |
 | Rocking Chair, Log Sofa | Sofa |
+| Fur Rug | Yoga Mat |
 
 ## Uninstall
 

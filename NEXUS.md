@@ -1,5 +1,5 @@
 Name: Cozy Cabin
-Summary: Cabin furniture that keeps you warm. A big Stone Fireplace with moving fire, a Wall Heater, a Rocking Chair that rocks while you sit, and a Log Sofa with thick cushions to nap on. All but the fireplace come in 8 colors. Craft them, or buy them in shops before the disaster. Heat, fuel, materials and prices are settings, and one makes removal safe.
+Summary: Cabin furniture that keeps you warm. A big Stone Fireplace with moving fire, a Wall Heater, a Rocking Chair that rocks while you sit, a Log Sofa to nap on and a Fur Rug. All but the fireplace come in 8 colors. Craft them, or buy them in shops before the disaster. Heat, fuel, materials and prices are settings, and one makes removal safe.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/3-remove-with-care.png[/img][/center]
@@ -12,6 +12,7 @@ Cozy Cabin adds a set of cabin furniture to Survival Log. Two of the pieces heat
 [*][b]Wall Heater[/b]: an electric heater that hangs on a wall spot, so it takes no floor space. It glows while it is on.[/*]
 [*][b]Rocking Chair[/b]: relax in it for Morale and Stamina. It rocks while you sit.[/*]
 [*][b]Log Sofa[/b]: a two-seat sofa made of logs, with thick cushions. Relax or nap on it. A nap gives a little more Stamina than one on a Sofa.[/*]
+[*][b]Fur Rug[/b]: a thick rug you can walk over.[/*]
 [*][b]Dye them[/b]: craft any piece except the fireplace in any of the game's 8 colors, or dye it later like other furniture.[/*]
 [*][b]Craft or buy[/b]: each recipe shows at the workbench once you reach its Production level. Before the disaster, the furniture shops that sell the Sofa sell the set too.[/*]
 [*][b]Settings[/b]: you set the heat, power, fuel use, Morale, Stamina, materials, what each piece gives back when taken down, Production level, shop price and shop stock. Change them on the Mod Manager's Mods screen or in the config file.[/*]
@@ -28,7 +29,7 @@ Cozy Cabin adds a set of cabin furniture to Survival Log. Two of the pieces heat
 Heaters in the same room add up. They work indoors, in the sunroom and in the basement.
 
 [size=5]Where they go[/size]
-The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot. The Stone Fireplace and the Log Sofa each take a medium floor spot, like a Sofa.
+The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa.
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
 [size=4][url=https://www.nexusmods.com/survivallog/mods/73]Get Mod Manager[/url] to set up all your mods in game  |  [url=https://sldb.core-directive.com/en/]Open the Survival Log wiki[/url] for items, recipes and maps[/size][/center]
@@ -71,6 +72,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-CozyCabin
 [*][b]壁挂电暖器[/b]：挂在墙面位上的电暖器，不占地面。开启时会发出红光。[/*]
 [*][b]摇椅[/b]：坐上去放松能增加心态、恢复精力，坐着时椅子会轻轻摇晃。[/*]
 [*][b]原木沙发[/b]：用原木搭的双人沙发，坐垫很厚，可以放松或小睡。小睡恢复的精力比沙发多一点。[/*]
+[*][b]毛皮地毯[/b]：厚厚的地毯，人可以从上面走过。[/*]
 [*][b]可以染色[/b]：除了壁炉，其他家具制作时都可以选游戏的 8 种颜色，之后也能像其他家具一样染色。[/*]
 [*][b]制作或购买[/b]：达到对应的生产等级后，配方就会出现在工作台。灾难前，卖沙发的家具店也会卖这套家具。[/*]
 [*][b]设置[/b]：供暖、耗电、燃料消耗、心态、精力、材料、拆除返还、生产等级、商店价格和库存都由你决定。可以在 Mod Manager 的「模组」界面改，也可以改配置文件。[/*]
@@ -87,7 +89,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-CozyCabin
 同一房间的供暖效果会叠加。取暖设备在室内、阳光房和地下室有效。
 
 [size=5]放在哪里[/size]
-壁挂电暖器挂在墙面位，摇椅放在小型位。石砌壁炉和原木沙发各占一个中型位，和沙发一样。
+壁挂电暖器挂在墙面位，摇椅放在小型位。石砌壁炉、原木沙发和毛皮地毯各占一个中型位，和沙发一样。
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 

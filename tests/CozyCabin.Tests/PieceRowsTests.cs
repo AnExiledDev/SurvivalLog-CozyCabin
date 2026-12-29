@@ -45,7 +45,9 @@ public class PieceRowsTests
 
         if (kind.Buttons.Count == 0)
         {
-            Assert.DoesNotContain(furniture.Fields, field => field.Name == "FurnitureFunc");
+            // The rug is copied from the Yoga Mat and must not keep its yoga button.
+            if (kind.IsPlain) Assert.Empty((int[])FieldOf(furniture, "FurnitureFunc"));
+            else Assert.DoesNotContain(furniture.Fields, field => field.Name == "FurnitureFunc");
 
             return;
         }
@@ -70,11 +72,22 @@ public class PieceRowsTests
         });
     }
 
+    [Fact]
+    public void TheFurRugIsInTheGameAndNobodyCanSleepOnIt()
+    {
+        var rug = Assert.Single(PieceRows.All, kind => kind.Part == "FurRug");
+        var plan = PlanOf(rug);
+
+        Assert.Empty((int[])FieldOf(Row(plan, Table.Furniture), "FurnitureFunc"));
+        Assert.DoesNotContain(plan.Rows, row => row.CopyFrom == PieceRows.StockNap.Func && row.Table == Table.Func);
+        Assert.DoesNotContain("nap", rug.Description.En, System.StringComparison.OrdinalIgnoreCase);
+    }
+
     // From the Data Dump: 2 is a medium floor spot, 4 a wall spot and 1 a small one.
     [Fact]
     public void EachPieceTakesItsOwnKindOfSpot()
     {
-        Assert.Equal(new[] { 2, 4, 1, 2 }, PieceRows.All.Select(kind => (int)Field(PlanOf(kind), Table.Furniture, "SlotType")));
+        Assert.Equal(new[] { 2, 4, 1, 2, 2 }, PieceRows.All.Select(kind => (int)Field(PlanOf(kind), Table.Furniture, "SlotType")));
     }
 
     // The fireplace runs on fuel and the wall heater on power, and neither uses the other.

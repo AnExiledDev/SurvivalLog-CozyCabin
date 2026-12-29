@@ -81,9 +81,9 @@
       "text": "모피 러그"
     },
     "CozyCabin.Texts.FurRug.Description": {
-      "en": "A thick, soft fur rug. You can lie down on it for a nap.",
-      "zh": "又厚又软的毛皮地毯，可以躺在上面打个盹。",
-      "text": "두껍고 부드러운 모피 러그입니다. 누워서 낮잠을 잘 수 있습니다."
+      "en": "A thick, soft fur rug to lay on the floor.",
+      "zh": "铺在地上的毛皮地毯，又厚又软。",
+      "text": "바닥에 까는 두껍고 부드러운 모피 러그입니다."
     },
     "CozyCabin.Texts.DyeColours.SageGreen": {
       "en": "Sage Green",
@@ -211,14 +211,14 @@
       "text": "Cozy Cabin"
     },
     "CozyCabin.about.Description": {
-      "en": "Adds a stone fireplace, a wall heater, a rocking chair and a log sofa to buy or craft.",
-      "zh": "新增石砌壁炉、壁挂电暖器、摇椅和原木沙发，可以购买或制作。",
-      "text": "돌 벽난로, 벽걸이 히터, 흔들의자, 통나무 소파를 추가합니다. 구매하거나 제작할 수 있습니다."
+      "en": "Adds a stone fireplace, a wall heater, a rocking chair, a log sofa and a fur rug to buy or craft.",
+      "zh": "新增石砌壁炉、壁挂电暖器、摇椅、原木沙发和毛皮地毯，可以购买或制作。",
+      "text": "돌 벽난로, 벽걸이 히터, 흔들의자, 통나무 소파, 모피 러그를 추가합니다. 구매하거나 제작할 수 있습니다."
     },
     "CozyCabin.config.Uninstall.UninstallPrep": {
-      "en": "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, and a Sofa for the Rocking Chair and the Log Sofa. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
-      "zh": "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
-      "text": "Cozy Cabin을 제거하기 전에 켜고 세이브를 불러오세요. 가방, 보관함, 바닥 등 세이브 어디에 있든 이 모드의 패키지가 모두 일반 가구의 패키지로 바뀝니다. 돌 벽난로는 난로, 벽걸이 히터는 전기 히터, 흔들의자와 통나무 소파는 소파가 됩니다. 상점도 이 모드의 가구를 팔지 않습니다. 설치했거나 다시 포장한 가구는 항상 이런 일반 가구로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 CozyCabin.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 패키지는 되돌아오지 않습니다."
+      "en": "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, a Sofa for the Rocking Chair and the Log Sofa, and a Yoga Mat for the Fur Rug. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发，毛皮地毯变成瑜伽垫。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Cozy Cabin을 제거하기 전에 켜고 세이브를 불러오세요. 가방, 보관함, 바닥 등 세이브 어디에 있든 이 모드의 패키지가 모두 일반 가구의 패키지로 바뀝니다. 돌 벽난로는 난로, 벽걸이 히터는 전기 히터, 흔들의자와 통나무 소파는 소파, 모피 러그는 요가 매트가 됩니다. 상점도 이 모드의 가구를 팔지 않습니다. 설치했거나 다시 포장한 가구는 항상 이런 일반 가구로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 CozyCabin.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 패키지는 되돌아오지 않습니다."
     },
     "CozyCabin.config.Dismantle.ReturnPercent": {
       "en": "How much of its materials a piece gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A piece whose Returns list is filled in gives back that list instead.",
@@ -389,6 +389,31 @@
       "en": "How many Log Sofas each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
       "zh": "灾难前每家家具店有几件原木沙发出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
       "text": "재난 전 가구 상점마다 파는 통나무 소파의 수입니다. 소파와 요가 매트를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    },
+    "CozyCabin.config.FurRug.Materials": {
+      "en": "What crafting a Fur Rug Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作毛皮地毯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "모피 러그 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.FurRug.Returns": {
+      "en": "What a Fur Rug gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除毛皮地毯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "모피 러그를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.FurRug.CraftLevel": {
+      "en": "The Production level you need to craft the Fur Rug. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作毛皮地毯需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "모피 러그를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "CozyCabin.config.FurRug.ShopPrice": {
+      "en": "What the furniture shops ask for a Fur Rug before the disaster. The Yoga Mat costs 30 there.",
+      "zh": "灾难前家具店卖毛皮地毯的价格。瑜伽垫在那里卖 30。",
+      "text": "재난 전 가구 상점에서 모피 러그를 파는 가격입니다. 그곳의 요가 매트는 30입니다."
+    },
+    "CozyCabin.config.FurRug.ShopStock": {
+      "en": "How many Fur Rugs each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件毛皮地毯出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 모피 러그의 수입니다. 소파와 요가 매트를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
     }
   }
 }

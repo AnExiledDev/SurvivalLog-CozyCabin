@@ -54,7 +54,6 @@ internal static class PieceModel
         },
         [PieceRows.FurRug] = new[]
         {
-            ("SleepPoint", new UnityEngine.Vector3(0f, 0.31f, 0f)),
             ("PetPoint", new UnityEngine.Vector3(0f, 0.05f, 0f)),
             ("CenterPoint", new UnityEngine.Vector3(0f, 0.2f, 0f)),
         },
@@ -185,7 +184,7 @@ internal static class PieceModel
         {
             (obstacle.center, obstacle.size) = Fit(obstacle.transform, worldMin, worldMax);
 
-            if (kind == PieceRows.FurRug) obstacle.enabled = false;
+            if (kind.IsPlain) obstacle.enabled = false;
         }
 
         if (root.Find("HeadBar") is { } bar && bar != null) bar.position = new UnityEngine.Vector3(bar.position.x, Math.Max(worldMin.y, worldMax.y) + HeadBarAboveTop, bar.position.z);

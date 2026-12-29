@@ -16,7 +16,7 @@ namespace CozyCabin;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.cozycabin";
-    private const string Version = "0.1.2";
+    private const string Version = "0.2.0";
 
     /// <summary>Exiled's Toolkit: applies each setting as soon as it changes, and reads the game's singletons safely.</summary>
     private const string ToolkitGuid = "com.dev.survivallog.exiledtoolkit";
@@ -25,8 +25,8 @@ public sealed class Plugin : BasePlugin
     public override void Load()
     {
         _uninstallPrep = Config.Bind("Uninstall", "UninstallPrep", false,
-            "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, and a Sofa for the Rocking Chair and the Log Sofa. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.\n" +
-            "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。");
+            "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, a Sofa for the Rocking Chair and the Log Sofa, and a Yoga Mat for the Fur Rug. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.\n" +
+            "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发，毛皮地毯变成瑜伽垫。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。");
 
         _returnPercent = Config.Bind("Dismantle", "ReturnPercent", MaterialList.DefaultReturnPercent, new ConfigDescription(
             "How much of its materials a piece gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A piece whose Returns list is filled in gives back that list instead.\n" +

@@ -57,6 +57,16 @@ Each piece has its own section. On the Mod Manager's Mods screen (0.14.0 or newe
 | `ShopPrice` | `80` | What the furniture shops ask for a Log Sofa before the disaster. The Sofa costs 20 there. Any value from `0` to `9999`. |
 | `ShopStock` | `1` | How many each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. `0` takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours. Any value from `0` to `20`. |
 
+## FurRug
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| `Materials` | `20214:4, 20003:2` | What crafting a Fur Rug Package takes, written as item id:count pairs split by commas. 20214 is Bandage and 20003 Waste Plastic. Up to 7 different items and up to 99 of each. A list the game cannot use (one it cannot read, an item that does not exist, a dye, or the same materials as another recipe) falls back to the default, with a line in `BepInEx\LogOutput.log` saying why. |
+| `Returns` | blank | What a Fur Rug gives back when you take it down, written like `Materials`. Left blank, it gives back the share of its materials set by `ReturnPercent`. `none` gives nothing back. A list gives back exactly what it names, and it can name any item in the game. Up to 7 different items and up to 99 of each. A list the game cannot use gives back the `ReturnPercent` share instead, with a line in `BepInEx\LogOutput.log` saying why. |
+| `CraftLevel` | `2` | The Production level you need to craft the Fur Rug. Its recipe shows at the workbench once you reach it. Any value from `2` to `5`. |
+| `ShopPrice` | `40` | What the furniture shops ask for a Fur Rug before the disaster. The Yoga Mat costs 30 there. Any value from `0` to `9999`. |
+| `ShopStock` | `1` | How many each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. `0` takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours. Any value from `0` to `20`. |
+
 ## Dismantle
 
 | Setting | Default | What it does |
@@ -67,4 +77,4 @@ Each piece has its own section. On the Mod Manager's Mods screen (0.14.0 or newe
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| `UninstallPrep` | `false` | Turn this on before you remove the mod, then load your save. Every package from the mod, in bags, in storage, on the floor and anywhere else in the save, becomes the package of a regular piece of furniture: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, and a Sofa for the Rocking Chair and the Log Sofa. The shops also stop selling the set. Placed and packed pieces are always saved as that regular furniture, so they are already safe. Then save the game, quit, and remove `CozyCabin.dll`. `BepInEx\LogOutput.log` says what was changed. Turning it off again does not change the packages back. |
+| `UninstallPrep` | `false` | Turn this on before you remove the mod, then load your save. Every package from the mod, in bags, in storage, on the floor and anywhere else in the save, becomes the package of a regular piece of furniture: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, a Sofa for the Rocking Chair and the Log Sofa, and a Yoga Mat for the Fur Rug. The shops also stop selling the set. Placed and packed pieces are always saved as that regular furniture, so they are already safe. Then save the game, quit, and remove `CozyCabin.dll`. `BepInEx\LogOutput.log` says what was changed. Turning it off again does not change the packages back. |

@@ -157,26 +157,26 @@ public static class PieceRows
         Description = Texts.FurRug.Description,
         Part = "FurRug",
         Ids = Numbered(5),
-        // The yoga mat, on the sofa's prefab: the mat's has no point to lie down at.
+        // The yoga mat, on the sofa's prefab.
         Stock = new RowIds(Item: 14052, Furniture: 70005, Recipe: 348, Action: 100014052, Effect: 100014052),
         StockPrefab = SofaPrefab,
         StockDyedItem = 14590,
         StockDyedRecipe = 1489,
         SpotType = 2,
         BoxPrefab = "P_WoodBox_02",
-        Buttons = new[] { new SeatButton(6993, IsNap: true) },
-        Defaults = new PieceSettings("20214:4, 20003:2", CraftLevel: 2, ShopPrice: 40, ShopStock: 1, NapStamina: 6f),
+        IsPlain = true,
+        Defaults = new PieceSettings("20214:4, 20003:2", CraftLevel: 2, ShopPrice: 40, ShopStock: 1),
     };
 
     /// <summary>The pieces in the game. Every row, setting, shop listing, text line, icon and model comes from this list.</summary>
-    public static readonly IReadOnlyList<PieceKind> All = new[] { Fireplace, WallHeater, RockingChair, LogSofa };
+    public static readonly IReadOnlyList<PieceKind> All = new[] { Fireplace, WallHeater, RockingChair, LogSofa, FurRug };
 
     /// <summary>
     /// The pieces switched off. Nothing of theirs goes into the game, and a save that still holds one turns it into its
     /// stock piece on load. Their ids and seat buttons stay taken, so no other piece may reuse them. To switch a piece
-    /// back on, move it to <see cref="All"/> and take its assets out of the Exclude in CozyCabin.csproj.
+    /// back on, move it to <see cref="All"/> and take its assets out of any Exclude in CozyCabin.csproj.
     /// </summary>
-    public static readonly IReadOnlyList<PieceKind> Off = new[] { FurRug };
+    public static readonly IReadOnlyList<PieceKind> Off = Array.Empty<PieceKind>();
 
     /// <summary>The piece placed as this furniture, or null for any other. Asked for every piece of furniture, so it makes nothing.</summary>
     public static PieceKind? OfFurniture(int furniture)
@@ -278,6 +278,7 @@ public static class PieceRows
         }
 
         if (kind.Buttons.Count > 0) furniture.Add(new RowField("FurnitureFunc", kind.Buttons.Select(button => button.Id).ToArray()));
+        else if (kind.IsPlain) furniture.Add(new RowField("FurnitureFunc", Array.Empty<int>()));
 
         foreach (var button in kind.Buttons)
             rows.AddRange(button.IsNap ? Nap(button.Id, settings) : Relax(kind, button.Id, settings));

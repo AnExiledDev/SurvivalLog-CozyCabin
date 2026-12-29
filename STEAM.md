@@ -17,7 +17,7 @@ Description (Steam BBCode):
 [*]Made for Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
 [/list]
 
-Cozy Cabin adds a stone fireplace, a wall heater, a rocking chair and a log sofa to buy or craft.
+Cozy Cabin adds a stone fireplace, a wall heater, a rocking chair, a log sofa and a fur rug to buy or craft.
 
 [h2]Features[/h2]
 [list]
@@ -25,6 +25,7 @@ Cozy Cabin adds a stone fireplace, a wall heater, a rocking chair and a log sofa
 [*][b]Wall Heater:[/b] An electric heater that hangs on a wall spot, so it takes no floor space.[/*]
 [*][b]Rocking Chair:[/b] Relax in it for Morale and Stamina. It rocks while you sit.[/*]
 [*][b]Log Sofa:[/b] Relax or nap on it. A nap gives a little more Stamina than one on a Sofa.[/*]
+[*][b]Fur Rug:[/b] A thick rug you can walk over.[/*]
 [*][b]Craft or buy:[/b] Craft them at the workbench once you reach the Production level, or buy them before the disaster in the furniture shops that sell the Sofa.[/*]
 [*][b]Dye them:[/b] Every piece except the fireplace comes in the game's 8 colors.[/*]
 [*][b]Fully configurable:[/b] Heat, power, fuel use, Morale, Stamina, materials, refunds, Production level, shop price and stock.[/*]
@@ -38,7 +39,7 @@ Nothing outside the game folder, no internet.
 The game saves each piece as regular furniture, so a save still loads without the mod. The set's packages in bags and storage would be lost, so do this first:
 [olist]
 [*]Turn on UninstallPrep, on the Mods screen or in the config file.[/*]
-[*]Load your save. The Stone Fireplace's package becomes a Heating Stove Package, the Wall Heater's an Electric Heater Package, and the Rocking Chair's and Log Sofa's a Sofa Package.[/*]
+[*]Load your save. The Stone Fireplace's package becomes a Heating Stove Package, the Wall Heater's an Electric Heater Package, the Rocking Chair's and Log Sofa's a Sofa Package, and the Fur Rug's a Yoga Mat Package.[/*]
 [*]Save. Do this for each save you want to keep, then quit and delete CozyCabin.dll from BepInEx\plugins.[/*]
 [/olist]
 

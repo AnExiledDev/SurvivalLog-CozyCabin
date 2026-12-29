@@ -36,14 +36,13 @@
 
   <!-- The models, their pictures and the icons travel inside the DLL. -->
   <ItemGroup>
-    <!-- The pieces in PieceRows.Off stay out of the DLL. -->
-    <EmbeddedResource Include="..\..\assets\*" Exclude="..\..\assets\FurRug*;..\..\assets\UI_Item_Icon_CozyCabin_FurRug*" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\assets\*" LogicalName="%(Filename)%(Extension)" />
   </ItemGroup>
 
   <!-- What the Mod Manager's Mods screen shows about this mod. -->
   <ItemGroup>
     <AssemblyMetadata Include="ModManager.Name" Value="Cozy Cabin&#10;木屋暖居" />
-    <AssemblyMetadata Include="ModManager.Description" Value="Adds a stone fireplace, a wall heater, a rocking chair and a log sofa to buy or craft.&#10;新增石砌壁炉、壁挂电暖器、摇椅和原木沙发，可以购买或制作。" />
+    <AssemblyMetadata Include="ModManager.Description" Value="Adds a stone fireplace, a wall heater, a rocking chair, a log sofa and a fur rug to buy or craft.&#10;新增石砌壁炉、壁挂电暖器、摇椅、原木沙发和毛皮地毯，可以购买或制作。" />
     <AssemblyMetadata Include="ModManager.Author" Value="AnExiledDev" />
     <AssemblyMetadata Include="ModManager.Category" Value="Gameplay" />
     <AssemblyMetadata Include="ModManager.GameVersion" Value="1.3.25706" />

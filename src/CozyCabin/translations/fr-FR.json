@@ -81,9 +81,9 @@
       "text": "Tapis de fourrure"
     },
     "CozyCabin.Texts.FurRug.Description": {
-      "en": "A thick, soft fur rug. You can lie down on it for a nap.",
-      "zh": "又厚又软的毛皮地毯，可以躺在上面打个盹。",
-      "text": "Un tapis de fourrure épais et doux. Vous pouvez vous y allonger pour faire la sieste."
+      "en": "A thick, soft fur rug to lay on the floor.",
+      "zh": "铺在地上的毛皮地毯，又厚又软。",
+      "text": "Un tapis de fourrure épais et doux à poser au sol."
     },
     "CozyCabin.Texts.DyeColours.SageGreen": {
       "en": "Sage Green",
@@ -211,14 +211,14 @@
       "text": "Cozy Cabin"
     },
     "CozyCabin.about.Description": {
-      "en": "Adds a stone fireplace, a wall heater, a rocking chair and a log sofa to buy or craft.",
-      "zh": "新增石砌壁炉、壁挂电暖器、摇椅和原木沙发，可以购买或制作。",
-      "text": "Ajoute une cheminée en pierre, un radiateur mural, un fauteuil à bascule et un canapé en rondins, à acheter ou à fabriquer."
+      "en": "Adds a stone fireplace, a wall heater, a rocking chair, a log sofa and a fur rug to buy or craft.",
+      "zh": "新增石砌壁炉、壁挂电暖器、摇椅、原木沙发和毛皮地毯，可以购买或制作。",
+      "text": "Ajoute une cheminée en pierre, un radiateur mural, un fauteuil à bascule, un canapé en rondins et un tapis de fourrure, à acheter ou à fabriquer."
     },
     "CozyCabin.config.Uninstall.UninstallPrep": {
-      "en": "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, and a Sofa for the Rocking Chair and the Log Sofa. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
-      "zh": "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
-      "text": "Activez ceci avant de retirer Cozy Cabin, puis chargez votre sauvegarde. Chaque colis du mod devient le colis d'un meuble ordinaire, dans vos sacs, vos rangements, par terre ou ailleurs dans la sauvegarde : un poêle pour la cheminée en pierre, un radiateur électrique pour le radiateur mural, et un canapé pour le fauteuil à bascule et le canapé en rondins. Les boutiques arrêtent aussi de vendre les meubles du mod. Les meubles que vous avez posés ou remballés sont toujours enregistrés comme ces meubles ordinaires : rien à faire. Ensuite, enregistrez la partie, quittez et supprimez CozyCabin.dll. LogOutput.log liste ce qui a changé. Désactiver ceci ne rend pas les colis d'avant."
+      "en": "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, a Sofa for the Rocking Chair and the Log Sofa, and a Yoga Mat for the Fur Rug. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发，毛皮地毯变成瑜伽垫。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Activez ceci avant de retirer Cozy Cabin, puis chargez votre sauvegarde. Chaque colis du mod devient le colis d'un meuble ordinaire, dans vos sacs, vos rangements, par terre ou ailleurs dans la sauvegarde : un poêle pour la cheminée en pierre, un radiateur électrique pour le radiateur mural, un canapé pour le fauteuil à bascule et le canapé en rondins, et un tapis de yoga pour le tapis de fourrure. Les boutiques arrêtent aussi de vendre les meubles du mod. Les meubles que vous avez posés ou remballés sont toujours enregistrés comme ces meubles ordinaires : rien à faire. Ensuite, enregistrez la partie, quittez et supprimez CozyCabin.dll. LogOutput.log liste ce qui a changé. Désactiver ceci ne rend pas les colis d'avant."
     },
     "CozyCabin.config.Dismantle.ReturnPercent": {
       "en": "How much of its materials a piece gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A piece whose Returns list is filled in gives back that list instead.",
@@ -389,6 +389,31 @@
       "en": "How many Log Sofas each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
       "zh": "灾难前每家家具店有几件原木沙发出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
       "text": "Nombre de canapés en rondins en vente dans chaque boutique de meubles avant la catastrophe. Ce sont les boutiques qui vendent le canapé ordinaire et le tapis de yoga. À 0, ils ne sont plus en vente. Si une boutique en a déjà plus, son stock descend à ce nombre. Les meubles déjà achetés restent à vous."
+    },
+    "CozyCabin.config.FurRug.Materials": {
+      "en": "What crafting a Fur Rug Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作毛皮地毯包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis de tapis de fourrure, écrit en paires id d'objet:nombre séparées par des virgules. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu, teinture ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "CozyCabin.config.FurRug.Returns": {
+      "en": "What a Fur Rug gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除毛皮地毯时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "Ce que rend le tapis de fourrure quand vous le démontez. S'écrit comme Materials. Laissé vide, il rend la part de ses matériaux fixée par ReturnPercent (sous Dismantle). none ne rend rien. Une liste rend exactement ce qu'elle indique, et tous les objets sont possibles. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Si la liste est illisible ou cite un objet qui n'existe pas, le meuble rend la part ReturnPercent à la place, et LogOutput.log dit pourquoi."
+    },
+    "CozyCabin.config.FurRug.CraftLevel": {
+      "en": "The Production level you need to craft the Fur Rug. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作毛皮地毯需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "Niveau de Production requis pour fabriquer le tapis de fourrure. Sa recette apparaît à l'établi dès que vous l'atteignez."
+    },
+    "CozyCabin.config.FurRug.ShopPrice": {
+      "en": "What the furniture shops ask for a Fur Rug before the disaster. The Yoga Mat costs 30 there.",
+      "zh": "灾难前家具店卖毛皮地毯的价格。瑜伽垫在那里卖 30。",
+      "text": "Prix demandé par les boutiques de meubles pour un tapis de fourrure avant la catastrophe. Le tapis de yoga y coûte 30."
+    },
+    "CozyCabin.config.FurRug.ShopStock": {
+      "en": "How many Fur Rugs each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件毛皮地毯出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "Nombre de tapis de fourrure en vente dans chaque boutique de meubles avant la catastrophe. Ce sont les boutiques qui vendent le canapé ordinaire et le tapis de yoga. À 0, ils ne sont plus en vente. Si une boutique en a déjà plus, son stock descend à ce nombre. Les meubles déjà achetés restent à vous."
     }
   }
 }

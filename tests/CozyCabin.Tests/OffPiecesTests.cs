@@ -1,4 +1,3 @@
-using System.Text.RegularExpressions;
 using CozyCabin.Core;
 using Xunit;
 
@@ -13,6 +12,10 @@ public class OffPiecesTests
         Dyes.Of(kind).Select(dye => Dyes.Ids(kind.Ids, dye)).Prepend(kind.Ids)
             .SelectMany(ids => new[] { ids.Item, ids.Furniture, ids.Recipe, ids.Action, ids.Effect })
             .Concat(kind.Buttons.Select(button => button.Id));
+
+    // Every piece is on today, so the rules for a save that holds one that is off are tried with the rug switched off.
+    private static readonly PieceKind[] Off = { PieceRows.FurRug };
+    private static readonly PieceKind[] On = PieceRows.All.Except(Off).ToArray();
 
     private static IEnumerable<int> OffIds => PieceRows.Off.SelectMany(IdsOf);
 
@@ -34,12 +37,7 @@ public class OffPiecesTests
     };
 
     [Fact]
-    public void TheFurRugIsOff()
-    {
-        Assert.Contains(PieceRows.FurRug, PieceRows.Off);
-        Assert.DoesNotContain(PieceRows.FurRug, PieceRows.All);
-        Assert.Empty(PieceRows.All.Intersect(PieceRows.Off));
-    }
+    public void NoPieceIsBothOnAndOff() => Assert.Empty(PieceRows.All.Intersect(PieceRows.Off));
 
     // When it comes back it needs its own ids, its text keys and its save marker, so no other piece may use them.
     [Fact]
@@ -82,11 +80,11 @@ public class OffPiecesTests
     [Fact]
     public void AnOffPiecesRecipesAreNotAmongTheGamesRecipes()
     {
-        var off = Uninstall.RecipesOf(PieceRows.Off).ToList();
+        var off = Uninstall.RecipesOf(Off).ToList();
 
         Assert.Contains(PieceRows.FurRug.Ids.Recipe, off);
         Assert.Contains(Dyes.Ids(PieceRows.FurRug.Ids, Dyes.All[7]).Recipe, off);
-        Assert.Empty(Uninstall.RecipesOf(PieceRows.All).Intersect(off));
+        Assert.Empty(Uninstall.RecipesOf(On).Intersect(off));
     }
 
     // A rug placed with 0.1.0 was saved as a stock Yoga Mat with the rug's marker in its name. It loads as that Yoga
@@ -97,15 +95,15 @@ public class OffPiecesTests
         var kind = PieceRows.FurRug;
         var save = new SaveTwin.Fields { AgentConfigId = kind.Ids.Furniture };
 
-        SaveTwin.ToStock(ref save, PieceRows.Off);
+        SaveTwin.ToStock(ref save, Off);
         Assert.StartsWith(kind.SaveMarker, save.Name);
 
-        Assert.True(SaveTwin.Retire(ref save, PieceRows.Off));
+        Assert.True(SaveTwin.Retire(ref save, Off));
         Assert.Equal(kind.Stock.Furniture, save.AgentConfigId);
         Assert.Null(save.Name);
 
-        Assert.False(SaveTwin.FromStock(ref save, PieceRows.All));
-        Assert.False(SaveTwin.Retire(ref save, PieceRows.Off));
+        Assert.False(SaveTwin.FromStock(ref save, On));
+        Assert.False(SaveTwin.Retire(ref save, Off));
         Assert.Equal(kind.Stock.Furniture, save.AgentConfigId);
     }
 
@@ -115,12 +113,12 @@ public class OffPiecesTests
         var kind = PieceRows.FurRug;
         var save = new SaveTwin.Fields { AgentConfigId = 7, IsBagFurniture = true, BagFurnitureConfigId = kind.Ids.Furniture };
 
-        SaveTwin.ToStock(ref save, PieceRows.Off);
+        SaveTwin.ToStock(ref save, Off);
 
-        Assert.True(SaveTwin.Retire(ref save, PieceRows.Off));
+        Assert.True(SaveTwin.Retire(ref save, Off));
         Assert.Equal((7, kind.Stock.Furniture), (save.AgentConfigId, save.BagFurnitureConfigId));
         Assert.Null(save.Name);
-        Assert.False(SaveTwin.Retire(ref save, PieceRows.Off));
+        Assert.False(SaveTwin.Retire(ref save, Off));
     }
 
     // A save from a game that never saved it as stock still holds the piece's own id.
@@ -130,30 +128,30 @@ public class OffPiecesTests
         var kind = PieceRows.FurRug;
         var save = new SaveTwin.Fields { AgentConfigId = kind.Ids.Furniture, IsBagFurniture = true, BagFurnitureConfigId = kind.Ids.Furniture };
 
-        Assert.True(SaveTwin.Retire(ref save, PieceRows.Off));
+        Assert.True(SaveTwin.Retire(ref save, Off));
         Assert.Equal((kind.Stock.Furniture, kind.Stock.Furniture), (save.AgentConfigId, save.BagFurnitureConfigId));
     }
 
     [Fact]
     public void ThePiecesThatAreOnAreLeftAlone()
     {
-        foreach (var kind in PieceRows.All)
+        foreach (var kind in On)
         {
             var save = new SaveTwin.Fields { AgentConfigId = kind.Ids.Furniture };
 
-            SaveTwin.ToStock(ref save, PieceRows.All);
+            SaveTwin.ToStock(ref save, On);
 
             var saved = save;
 
-            Assert.False(SaveTwin.Retire(ref save, PieceRows.Off));
+            Assert.False(SaveTwin.Retire(ref save, Off));
             Assert.Equal(saved, save);
-            Assert.True(SaveTwin.FromStock(ref save, PieceRows.All));
+            Assert.True(SaveTwin.FromStock(ref save, On));
             Assert.Equal(kind.Ids.Furniture, save.AgentConfigId);
         }
 
         var yogaMat = new SaveTwin.Fields { AgentConfigId = PieceRows.FurRug.Stock.Furniture };
 
-        Assert.False(SaveTwin.Retire(ref yogaMat, PieceRows.Off));
+        Assert.False(SaveTwin.Retire(ref yogaMat, Off));
         Assert.Equal(PieceRows.FurRug.Stock.Furniture, yogaMat.AgentConfigId);
     }
 
@@ -164,28 +162,28 @@ public class OffPiecesTests
         var kind = PieceRows.FurRug;
         var ochre = Dyes.All[7];
 
-        Assert.Equal(14052, Uninstall.StockItem(kind.Ids.Item, PieceRows.Off));
-        Assert.Equal(Dyes.StockIds(kind, ochre).Item, Uninstall.StockItem(Dyes.Ids(kind.Ids, ochre).Item, PieceRows.Off));
-        Assert.Equal(kind.Stock.Furniture, Uninstall.StockFurniture(kind.Ids.Furniture, PieceRows.Off));
+        Assert.Equal(14052, Uninstall.StockItem(kind.Ids.Item, Off));
+        Assert.Equal(Dyes.StockIds(kind, ochre).Item, Uninstall.StockItem(Dyes.Ids(kind.Ids, ochre).Item, Off));
+        Assert.Equal(kind.Stock.Furniture, Uninstall.StockFurniture(kind.Ids.Furniture, Off));
 
         var records = new Dictionary<int, int> { [kind.Ids.Furniture] = 2, [PieceRows.LogSofa.Ids.Furniture] = 1 };
 
-        Assert.Equal(new[] { (kind.Ids.Furniture, kind.Stock.Furniture, 2) }, Uninstall.LedgerMoves(records, PieceRows.Off));
+        Assert.Equal(new[] { (kind.Ids.Furniture, kind.Stock.Furniture, 2) }, Uninstall.LedgerMoves(records, Off));
     }
 
     [Fact]
     public void TheOtherPiecesPackagesAreNotTouched()
     {
-        foreach (var kind in PieceRows.All)
+        foreach (var kind in On)
         {
             Assert.All(Dyes.Of(kind).Select(dye => Dyes.Ids(kind.Ids, dye)).Prepend(kind.Ids), ids =>
             {
-                Assert.Null(Uninstall.StockItem(ids.Item, PieceRows.Off));
-                Assert.Null(Uninstall.StockFurniture(ids.Furniture, PieceRows.Off));
+                Assert.Null(Uninstall.StockItem(ids.Item, Off));
+                Assert.Null(Uninstall.StockFurniture(ids.Furniture, Off));
             });
         }
 
-        Assert.Null(Uninstall.StockItem(14052, PieceRows.Off));
+        Assert.Null(Uninstall.StockItem(14052, Off));
     }
 
     // The player reads these, and an off piece is not in the game.
@@ -198,15 +196,11 @@ public class OffPiecesTests
     {
         var text = File.ReadAllText(Repo.Above(file));
 
-        Assert.DoesNotMatch(new Regex(@"\brugs?\b", RegexOptions.IgnoreCase), text);
-
         foreach (var kind in PieceRows.Off)
         {
             Assert.DoesNotContain(kind.Title.En, text, StringComparison.OrdinalIgnoreCase);
             Assert.DoesNotContain(kind.Title.Zh, text);
             Assert.DoesNotContain(kind.Part, text);
         }
-
-        Assert.DoesNotContain("\u5730\u6bef", text);
     }
 }

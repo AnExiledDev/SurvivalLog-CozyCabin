@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- Adds the Fur Rug, to buy or craft in 8 colors. You can walk over it.
+
 ## 0.1.2
 
 - Now in Korean, Japanese, Russian and French too. These are machine translations.

@@ -66,8 +66,11 @@ public sealed record PieceKind
     /// <summary>The box that stands there until it is unpacked.</summary>
     public string BoxPrefab { get; init; } = "P_WoodBox_01";
 
-    /// <summary>The buttons of a seat. A piece with none keeps the stock piece's buttons.</summary>
+    /// <summary>The buttons of a seat. A piece with none keeps the stock piece's buttons, unless it <see cref="IsPlain"/>.</summary>
     public IReadOnlyList<SeatButton> Buttons { get; init; } = Array.Empty<SeatButton>();
+
+    /// <summary>Only there to look at: it leaves out the stock piece's buttons, and people walk over it.</summary>
+    public bool IsPlain { get; init; }
 
     /// <summary>Its row in the electrical table, which says how fast it burns fuel. 0 for a piece that burns none.</summary>
     public int BurnerId { get; init; }
