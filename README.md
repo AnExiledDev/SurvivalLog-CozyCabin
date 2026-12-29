@@ -37,7 +37,7 @@ These are the default settings, and you can change every number.
 
 ## Where they go
 
-The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa.
+The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. With Floor Plan 0.8.0 or newer you can put the rug anywhere on the floor.
 
 ## Getting them
 

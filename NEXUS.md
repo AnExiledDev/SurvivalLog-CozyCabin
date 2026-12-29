@@ -29,7 +29,7 @@ Cozy Cabin adds a set of cabin furniture to Survival Log. Two of the pieces heat
 Heaters in the same room add up. They work indoors, in the sunroom and in the basement.
 
 [size=5]Where they go[/size]
-The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa.
+The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. With Floor Plan 0.8.0 or newer you can put the rug anywhere on the floor.
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
 [size=4][url=https://www.nexusmods.com/survivallog/mods/73]Get Mod Manager[/url] to set up all your mods in game  |  [url=https://sldb.core-directive.com/en/]Open the Survival Log wiki[/url] for items, recipes and maps[/size][/center]
@@ -89,7 +89,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-CozyCabin
 同一房间的供暖效果会叠加。取暖设备在室内、阳光房和地下室有效。
 
 [size=5]放在哪里[/size]
-壁挂电暖器挂在墙面位，摇椅放在小型位。石砌壁炉、原木沙发和毛皮地毯各占一个中型位，和沙发一样。
+壁挂电暖器挂在墙面位，摇椅放在小型位。石砌壁炉、原木沙发和毛皮地毯各占一个中型位，和沙发一样。装有户型规划 0.8.0 或更新版本时，地毯可以放在地面任意位置。
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 

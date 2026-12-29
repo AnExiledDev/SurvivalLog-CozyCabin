@@ -2,7 +2,7 @@
 
 ## 0.2.0
 
-- Adds the Fur Rug, to buy or craft in 8 colors. You can walk over it.
+- Adds the Fur Rug, to buy or craft in 8 colors. You can walk over it. With Floor Plan 0.8.0 or newer you can put it anywhere on the floor.
 
 ## 0.1.2
 
