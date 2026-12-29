@@ -12,7 +12,8 @@ namespace CozyCabin.Adapters;
 /// <summary>
 /// While the Uninstall prep setting is on, turns everything of the mod's in the loaded run into what a game without
 /// the mod knows (see <see cref="Uninstall"/>): the piece packages in bags, storage and on the floor of the place the
-/// player is in, the same in every other place the save holds, the shops' stock, and the pre-disaster purchase record.
+/// player is in, the same in every other place the save holds, in the
+/// neighbour's basket and waiting at the beacon, the shops' stock, and the pre-disaster purchase record.
 /// The stock setting is held at 0 meanwhile, so the shops stop listing the pieces. Nothing it changes is undone when
 /// the setting goes off again: the packages stay stock ones.
 /// It sweeps right before every save, in a prefix on BattleLogicWorld.SaveGame: every save of the run (a manual save,
@@ -90,7 +91,10 @@ internal static class UninstallPrep
         var shops = ShopStock.RemovePieces();
         var bought = Ledger(world._DataCollectionManager);
         var recipes = Recipes(world._ToolTableManager);
-        var saved = save == null ? 0 : Saved(save, PieceRows.All);
+        var saved = save == null ? 0 : Saved(save, PieceRows.All) + OffPieces.BeaconQueue(save, PieceRows.All);
+
+        // The save is given the live list of basket returns when it is written.
+        saved += OffPieces.BasketReturns(world._NeighborBasketReturnManager?.pendingReturns, PieceRows.All);
 
         if (packages + shops + bought + saved + recipes > 0)
             Log($"Uninstall prep: {packages} piece packages here and {saved} saved elsewhere turned into stock ones, {shops} shop entries removed, {bought} purchase records moved to stock pieces, {recipes} piece recipes taken off the unlocked list. Save the game, then remove CozyCabin.dll.");

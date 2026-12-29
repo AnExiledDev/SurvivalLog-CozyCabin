@@ -4,6 +4,7 @@ using GameCore.HotUpdate;
 using GameCore.HotUpdate.Battle.Logic;
 using CozyCabin.Core;
 using ExiledToolkit.Game;
+using Il2CppReturns = Il2CppSystem.Collections.Generic.List<GameCore.HotUpdate.BasketScheduledReturn>;
 using Il2CppStock = Il2CppSystem.Collections.Generic.Dictionary<int, int>;
 
 namespace CozyCabin.Adapters;
@@ -40,8 +41,8 @@ internal static class OffPieces
         {
             if (__0?._CurSave_k__BackingField is not { } save || PieceRows.Off.Count == 0) return;
 
-            var packages = UninstallPrep.Saved(save, PieceRows.Off) + BasketReturns(save);
-            var moving = BeaconQueue(save);
+            var packages = UninstallPrep.Saved(save, PieceRows.Off) + BasketReturns(save._BasketPendingReturns_k__BackingField, PieceRows.Off);
+            var moving = BeaconQueue(save, PieceRows.Off);
             var recipes = Recipes(save);
             var bought = Ledger(save._PreDisasterFurniturePurchaseRecords_k__BackingField);
 
@@ -54,11 +55,11 @@ internal static class OffPieces
         }
     }
 
-    private static int BasketReturns(SaveChildData save)
+    internal static int BasketReturns(Il2CppReturns? returns, IReadOnlyList<PieceKind> kinds)
     {
         var count = 0;
 
-        if (save._BasketPendingReturns_k__BackingField is not { } returns) return 0;
+        if (returns == null) return 0;
 
         foreach (var pending in returns)
         {
@@ -68,7 +69,7 @@ internal static class OffPieces
 
             for (var i = 0; i < items.Count; i++)
             {
-                if (Uninstall.StockItem(items[i], PieceRows.Off) is not int stock) continue;
+                if (Uninstall.StockItem(items[i], kinds) is not int stock) continue;
 
                 items[i] = stock;
                 count++;
@@ -78,7 +79,7 @@ internal static class OffPieces
         return count;
     }
 
-    private static int BeaconQueue(SaveChildData save)
+    internal static int BeaconQueue(SaveChildData save, IReadOnlyList<PieceKind> kinds)
     {
         var count = 0;
 
@@ -86,7 +87,7 @@ internal static class OffPieces
 
         foreach (var waiting in queue)
         {
-            if (waiting == null || Uninstall.StockFurniture(waiting._FurnitureConfigId_k__BackingField, PieceRows.Off) is not int stock) continue;
+            if (waiting == null || Uninstall.StockFurniture(waiting._FurnitureConfigId_k__BackingField, kinds) is not int stock) continue;
 
             waiting._FurnitureConfigId_k__BackingField = stock;
             count++;
