@@ -128,7 +128,7 @@ public sealed class Plugin : BasePlugin
         var stamina = canRelax
             ? Config.Bind(section, "RelaxStamina", defaults.RelaxStamina, new ConfigDescription(
                 $"How much Stamina you get when you finish a Relax in the {name}.\n" +
-                $"在{chinese}上放松完恢复多少体力。",
+                $"在{chinese}上放松完恢复多少精力。",
                 new AcceptableValueRange<int>(0, 100)))
             : null;
         var perDay = canRelax
@@ -140,7 +140,7 @@ public sealed class Plugin : BasePlugin
         var nap = kind.Buttons.Any(button => button.IsNap)
             ? Config.Bind(section, "NapStamina", defaults.NapStamina, new ConfigDescription(
                 $"How much Stamina each half hour of a Nap on the {name} gives. The Sofa gives 6.\n" +
-                $"在{chinese}上小睡时，每半小时恢复多少体力。沙发是 6。",
+                $"在{chinese}上小睡时，每半小时恢复多少精力。沙发是 6。",
                 new AcceptableValueRange<float>(0f, 50f)))
             : null;
         var materials = Config.Bind(section, PieceChoices.MaterialsKey, defaults.Materials, new ConfigDescription(

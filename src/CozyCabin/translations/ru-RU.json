@@ -307,7 +307,7 @@
     },
     "CozyCabin.config.RockingChair.RelaxStamina": {
       "en": "How much Stamina you get when you finish a Relax in the Rocking Chair.",
-      "zh": "在摇椅上放松完恢复多少体力。",
+      "zh": "在摇椅上放松完恢复多少精力。",
       "text": "Сколько выносливости вы получаете, когда закончите отдых в кресле-качалке."
     },
     "CozyCabin.config.RockingChair.RelaxPerDay": {
@@ -352,7 +352,7 @@
     },
     "CozyCabin.config.LogSofa.RelaxStamina": {
       "en": "How much Stamina you get when you finish a Relax in the Log Sofa.",
-      "zh": "在原木沙发上放松完恢复多少体力。",
+      "zh": "在原木沙发上放松完恢复多少精力。",
       "text": "Сколько выносливости вы получаете, когда закончите отдых на диване из брёвен."
     },
     "CozyCabin.config.LogSofa.RelaxPerDay": {
@@ -362,7 +362,7 @@
     },
     "CozyCabin.config.LogSofa.NapStamina": {
       "en": "How much Stamina each half hour of a Nap on the Log Sofa gives. The Sofa gives 6.",
-      "zh": "在原木沙发上小睡时，每半小时恢复多少体力。沙发是 6。",
+      "zh": "在原木沙发上小睡时，每半小时恢复多少精力。沙发是 6。",
       "text": "Сколько выносливости даёт каждые полчаса дрёмы на диване из брёвен. Обычный диван даёт 6."
     },
     "CozyCabin.config.LogSofa.Materials": {
