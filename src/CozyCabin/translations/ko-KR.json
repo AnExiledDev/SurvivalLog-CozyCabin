@@ -1,0 +1,394 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "CozyCabin.Texts.Package": {
+      "en": "{0} Package",
+      "zh": "{0}包裹",
+      "text": "{0} 패키지"
+    },
+    "CozyCabin.Texts.DyedPackage": {
+      "en": "{0} {1} Package",
+      "zh": "{0}{1}包裹",
+      "text": "{0} {1} 패키지"
+    },
+    "CozyCabin.Texts.Unpack": {
+      "en": "Unpack {0}",
+      "zh": "拆封 {0}",
+      "text": "{0} 풀기"
+    },
+    "CozyCabin.Texts.Unpacking": {
+      "en": "Unpacking {0}...",
+      "zh": "拆封 {0}中…",
+      "text": "{0} 푸는 중..."
+    },
+    "CozyCabin.Texts.Relax": {
+      "en": "Relax",
+      "zh": "放松一下",
+      "text": "휴식"
+    },
+    "CozyCabin.Texts.Relaxing": {
+      "en": "Relaxing...",
+      "zh": "放松中…",
+      "text": "휴식 중..."
+    },
+    "CozyCabin.Texts.Fireplace.Name": {
+      "en": "Stone Fireplace",
+      "zh": "石砌壁炉",
+      "text": "돌 벽난로"
+    },
+    "CozyCabin.Texts.Fireplace.Description": {
+      "en": "A big stone fireplace with a wooden mantel. It burns fuel, needs no power, and keeps a room very warm.",
+      "zh": "带木质壁炉架的大石砌壁炉。烧燃料，不用电，能让房间非常暖和。",
+      "text": "나무 선반을 얹은 커다란 돌 벽난로입니다. 연료를 태우고 전력이 필요 없으며, 방을 아주 따뜻하게 합니다."
+    },
+    "CozyCabin.Texts.WallHeater.Name": {
+      "en": "Wall Heater",
+      "zh": "壁挂电暖器",
+      "text": "벽걸이 히터"
+    },
+    "CozyCabin.Texts.WallHeater.Description": {
+      "en": "An electric heater that hangs on the wall. Heats the room and takes no floor space.",
+      "zh": "挂在墙上的电暖器，能给房间供暖，又不占地面。",
+      "text": "벽에 거는 전기 히터입니다. 방을 데우고 바닥 공간을 차지하지 않습니다."
+    },
+    "CozyCabin.Texts.RockingChair.Name": {
+      "en": "Rocking Chair",
+      "zh": "摇椅",
+      "text": "흔들의자"
+    },
+    "CozyCabin.Texts.RockingChair.Description": {
+      "en": "A wooden rocking chair with a soft cushion. It rocks while you relax in it.",
+      "zh": "铺着软垫的木摇椅，坐上去放松时会轻轻摇晃。",
+      "text": "부드러운 쿠션을 깐 나무 흔들의자입니다. 앉아서 쉬는 동안 흔들거립니다."
+    },
+    "CozyCabin.Texts.LogSofa.Name": {
+      "en": "Log Sofa",
+      "zh": "原木沙发",
+      "text": "통나무 소파"
+    },
+    "CozyCabin.Texts.LogSofa.Description": {
+      "en": "A two-seat sofa built from logs, with thick cushions. Good for relaxing or a nap.",
+      "zh": "用原木搭的双人沙发，坐垫很厚，适合放松或打个盹。",
+      "text": "통나무로 만든 2인용 소파로, 쿠션이 두툼합니다. 휴식이나 낮잠에 좋습니다."
+    },
+    "CozyCabin.Texts.FurRug.Name": {
+      "en": "Fur Rug",
+      "zh": "毛皮地毯",
+      "text": "모피 러그"
+    },
+    "CozyCabin.Texts.FurRug.Description": {
+      "en": "A thick, soft fur rug. You can lie down on it for a nap.",
+      "zh": "又厚又软的毛皮地毯，可以躺在上面打个盹。",
+      "text": "두껍고 부드러운 모피 러그입니다. 누워서 낮잠을 잘 수 있습니다."
+    },
+    "CozyCabin.Texts.DyeColours.SageGreen": {
+      "en": "Sage Green",
+      "zh": "鼠尾草绿",
+      "text": "세이지 그린"
+    },
+    "CozyCabin.Texts.DyeColours.Terracotta": {
+      "en": "Terracotta",
+      "zh": "陶土橙",
+      "text": "테라코타"
+    },
+    "CozyCabin.Texts.DyeColours.CreamYellow": {
+      "en": "Cream Yellow",
+      "zh": "奶油黄",
+      "text": "크림 옐로"
+    },
+    "CozyCabin.Texts.DyeColours.DuskBlue": {
+      "en": "Dusk Blue",
+      "zh": "暮蓝",
+      "text": "더스크 블루"
+    },
+    "CozyCabin.Texts.DyeColours.CherryBlossom": {
+      "en": "Cherry Blossom",
+      "zh": "樱花粉",
+      "text": "벚꽃색"
+    },
+    "CozyCabin.Texts.DyeColours.OatWhite": {
+      "en": "Oat White",
+      "zh": "燕麦白",
+      "text": "오트 화이트"
+    },
+    "CozyCabin.Texts.DyeColours.MistPurple": {
+      "en": "Mist Purple",
+      "zh": "雾紫",
+      "text": "미스트 퍼플"
+    },
+    "CozyCabin.Texts.DyeColours.OchreRed": {
+      "en": "Ochre Red",
+      "zh": "赭红",
+      "text": "오커 레드"
+    },
+    "CozyCabin.Texts.ListProblems.Empty": {
+      "en": "it lists no materials",
+      "zh": "清单里没有材料",
+      "text": "목록에 재료가 없습니다"
+    },
+    "CozyCabin.Texts.ListProblems.NotAPair": {
+      "en": "'{0}' is not written as item id:count",
+      "zh": "「{0}」没有写成「物品编号:数量」",
+      "text": "'{0}'은(는) 아이템 id:개수 형식이 아닙니다"
+    },
+    "CozyCabin.Texts.ListProblems.OutOfRange": {
+      "en": "'{0}' needs an item id above 0 and a count from 1 to {1}",
+      "zh": "「{0}」的物品编号要大于 0，数量要在 1 到 {1} 之间",
+      "text": "'{0}'의 아이템 id는 0보다 크고 개수는 1부터 {1}까지여야 합니다"
+    },
+    "CozyCabin.Texts.ListProblems.TooManyOfOne": {
+      "en": "item {0} is listed {1} times, more than {2}",
+      "zh": "物品 {0} 一共列了 {1} 个，超过了 {2} 个",
+      "text": "아이템 {0}이(가) {1}개 들어 있어 최대 {2}개를 넘습니다"
+    },
+    "CozyCabin.Texts.ListProblems.TooManyKinds": {
+      "en": "it lists {0} different materials, more than the {1} a recipe can show",
+      "zh": "清单里有 {0} 种材料，超过了配方能显示的 {1} 种",
+      "text": "재료 종류가 {0}가지라 레시피에 표시할 수 있는 {1}가지를 넘습니다"
+    },
+    "CozyCabin.Texts.MaterialsNotes.Empty": {
+      "en": "The list is empty, so the piece keeps its default materials.",
+      "zh": "材料清单是空的，这件家具会改用默认材料。",
+      "text": "목록이 비어 있습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so the piece keeps its default materials.",
+      "zh": "这份清单无法读取（{0}），这件家具会改用默认材料。",
+      "text": "목록을 읽을 수 없습니다({0}). 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so the piece keeps its default materials.",
+      "zh": "游戏里没有物品 {0}，这件家具会改用默认材料。",
+      "text": "게임에 아이템 {0}이(가) 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.Dye": {
+      "en": "A dye cannot be one of the materials: picking a color adds one when crafting, so the piece keeps its default materials.",
+      "zh": "染料不能作为材料：制作时选颜色会自动加上一份。这件家具会改用默认材料。",
+      "text": "염료는 재료로 쓸 수 없습니다. 제작할 때 색을 고르면 염료가 하나 추가됩니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.RecipeUses": {
+      "en": "The game's {0} recipe takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "游戏里{0}的配方用的正是这些材料。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "게임의 {0} 레시피가 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.SomeRecipeUses": {
+      "en": "A recipe the game already has takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "游戏里已有配方用的正是这些材料。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "게임에 이미 있는 레시피가 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.OtherDefault": {
+      "en": "These are the {0}'s default materials, which it keeps in case its own list cannot be used. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "这是{0}的默认材料，要留给它备用。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "이것은 {0}의 기본 재료입니다. 자체 목록을 쓸 수 없을 때를 위해 남겨 둡니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.MaterialsNotes.OtherUses": {
+      "en": "The {0} already takes exactly these materials. Two recipes cannot take the same materials, so this piece keeps its default materials.",
+      "zh": "{0}已经用了完全相同的材料。两个配方不能用完全相同的材料，这件家具会改用默认材料。",
+      "text": "{0}이(가) 이미 정확히 이 재료를 씁니다. 두 레시피가 같은 재료를 쓸 수 없습니다. 그래서 이 가구는 기본 재료를 그대로 씁니다."
+    },
+    "CozyCabin.Texts.ReturnsNotes.Unreadable": {
+      "en": "The list cannot be read ({0}), so taking the piece down gives back its Return percent share.",
+      "zh": "这份清单无法读取（{0}），拆除时改按「Return percent」返还。",
+      "text": "목록을 읽을 수 없습니다({0}). 그래서 가구를 해체하면 Return percent 비율만큼 돌려줍니다."
+    },
+    "CozyCabin.Texts.ReturnsNotes.NoSuchItem": {
+      "en": "The game has no item {0}, so taking the piece down gives back its Return percent share.",
+      "zh": "游戏里没有物品 {0}，拆除时改按「Return percent」返还。",
+      "text": "게임에 아이템 {0}이(가) 없습니다. 그래서 가구를 해체하면 Return percent 비율만큼 돌려줍니다."
+    },
+    "CozyCabin.Texts.ReturnsNotes.Blank": {
+      "en": "Follows Return percent: {0}% of the materials.",
+      "zh": "按「Return percent」返还材料的 {0}%。",
+      "text": "Return percent를 따름: 재료의 {0}%."
+    },
+    "CozyCabin.about.Name": {
+      "en": "Cozy Cabin",
+      "zh": "木屋暖居",
+      "text": "Cozy Cabin"
+    },
+    "CozyCabin.about.Description": {
+      "en": "Adds a stone fireplace, a wall heater, a rocking chair and a log sofa to buy or craft.",
+      "zh": "新增石砌壁炉、壁挂电暖器、摇椅和原木沙发，可以购买或制作。",
+      "text": "돌 벽난로, 벽걸이 히터, 흔들의자, 통나무 소파를 추가합니다. 구매하거나 제작할 수 있습니다."
+    },
+    "CozyCabin.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove Cozy Cabin, then load your save. Every package from this mod becomes the package of a regular piece of furniture, in your bags, in storage, on the floor and anywhere else in the save: a Heating Stove for the Stone Fireplace, an Electric Heater for the Wall Heater, and a Sofa for the Rocking Chair and the Log Sofa. The shops also stop selling this mod's furniture. Furniture you have placed or packed up is always saved as those regular pieces, so it is already safe. Then save the game, quit, and remove CozyCabin.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除木屋暖居模组之前请先打开此项，然后读取存档。背包、储物、地上以及存档里其他地方的本模组包裹都会变成普通家具的包裹：石砌壁炉变成暖炉，壁挂电暖器变成电暖器，摇椅和原木沙发变成沙发。商店也不再出售本模组的家具。已摆放和已打包的家具本来就按这些普通家具保存，不受影响。然后存档、退出游戏，再删除 CozyCabin.dll。改了哪些东西写在 LogOutput.log 里。再关掉此项，包裹也不会变回来。",
+      "text": "Cozy Cabin을 제거하기 전에 켜고 세이브를 불러오세요. 가방, 보관함, 바닥 등 세이브 어디에 있든 이 모드의 패키지가 모두 일반 가구의 패키지로 바뀝니다. 돌 벽난로는 난로, 벽걸이 히터는 전기 히터, 흔들의자와 통나무 소파는 소파가 됩니다. 상점도 이 모드의 가구를 팔지 않습니다. 설치했거나 다시 포장한 가구는 항상 이런 일반 가구로 저장되므로 이미 안전합니다. 그다음 게임을 저장하고 종료한 뒤 CozyCabin.dll을 삭제하세요. 바뀐 내용은 LogOutput.log에 나옵니다. 다시 꺼도 패키지는 되돌아오지 않습니다."
+    },
+    "CozyCabin.config.Dismantle.ReturnPercent": {
+      "en": "How much of its materials a piece gives back when you take it down, as a percent of its recipe. 50 is about half, like other furniture in the game. 0 gives nothing back and 100 gives back everything. The total is rounded down, but it is always at least one item unless this is 0. A piece whose Returns list is filled in gives back that list instead.",
+      "zh": "拆除本模组的家具时返还多少材料，按配方的百分比计。50 约为一半，和普通家具一样。0 什么都不返还，100 全部返还。总数向下取整，但只要不是 0，至少返还一件。填了 Returns 清单的家具按清单返还。",
+      "text": "가구를 해체할 때 재료를 얼마나 돌려줄지 레시피에 대한 퍼센트로 정합니다. 50이면 게임의 다른 가구처럼 절반 정도입니다. 0이면 아무것도 돌려주지 않고, 100이면 전부 돌려줍니다. 합계는 내림하지만, 0이 아니면 항상 최소 1개는 돌려줍니다. Returns 목록을 채운 가구는 대신 그 목록대로 돌려줍니다."
+    },
+    "CozyCabin.config.Fireplace.HeatOutput": {
+      "en": "How much the Stone Fireplace warms its room while it runs. The Electric Heater and the Heating Stove give 1 and the Air Conditioner 2. Heaters in the same room add up.",
+      "zh": "石砌壁炉运行时为所在房间升温多少。电暖器和暖炉是 1，空调是 2。同一房间的供暖效果会叠加。",
+      "text": "돌 벽난로가 작동하는 동안 방을 얼마나 따뜻하게 하는지 정합니다. 전기 히터와 난로는 1, 에어컨은 2입니다. 같은 방에 있는 난방기의 효과는 더해집니다."
+    },
+    "CozyCabin.config.Fireplace.BurnRate": {
+      "en": "How fast the Stone Fireplace burns fuel. The Heating Stove burns 50. At twice the number the same fuel lasts half as long.",
+      "zh": "石砌壁炉烧燃料的速度。暖炉是 50。数值翻倍，同样的燃料只能烧一半时间。",
+      "text": "돌 벽난로가 연료를 태우는 속도입니다. 난로는 50입니다. 수치가 두 배면 같은 연료가 절반 시간만 갑니다."
+    },
+    "CozyCabin.config.Fireplace.Materials": {
+      "en": "What crafting a Stone Fireplace Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作石砌壁炉包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "돌 벽난로 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.Fireplace.Returns": {
+      "en": "What a Stone Fireplace gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除石砌壁炉时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "돌 벽난로를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.Fireplace.CraftLevel": {
+      "en": "The Production level you need to craft the Stone Fireplace. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作石砌壁炉需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "돌 벽난로를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "CozyCabin.config.Fireplace.ShopPrice": {
+      "en": "What the furniture shops ask for a Stone Fireplace before the disaster. The Sofa costs 20 there.",
+      "zh": "灾难前家具店卖石砌壁炉的价格。沙发在那里卖 20。",
+      "text": "재난 전 가구 상점에서 돌 벽난로를 파는 가격입니다. 그곳의 소파는 20입니다."
+    },
+    "CozyCabin.config.Fireplace.ShopStock": {
+      "en": "How many Stone Fireplaces each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件石砌壁炉出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 돌 벽난로의 수입니다. 소파와 요가 매트를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    },
+    "CozyCabin.config.WallHeater.HeatOutput": {
+      "en": "How much the Wall Heater warms its room while it runs. The Electric Heater and the Heating Stove give 1 and the Air Conditioner 2. Heaters in the same room add up.",
+      "zh": "壁挂电暖器运行时为所在房间升温多少。电暖器和暖炉是 1，空调是 2。同一房间的供暖效果会叠加。",
+      "text": "벽걸이 히터가 작동하는 동안 방을 얼마나 따뜻하게 하는지 정합니다. 전기 히터와 난로는 1, 에어컨은 2입니다. 같은 방에 있는 난방기의 효과는 더해집니다."
+    },
+    "CozyCabin.config.WallHeater.PowerCost": {
+      "en": "Power the Wall Heater draws while it is on. The Electric Heater draws 8.",
+      "zh": "壁挂电暖器开启时的耗电量。电暖器耗电 8。",
+      "text": "벽걸이 히터가 켜져 있는 동안 쓰는 전력입니다. 전기 히터는 8을 씁니다."
+    },
+    "CozyCabin.config.WallHeater.Materials": {
+      "en": "What crafting a Wall Heater Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作壁挂电暖器包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "벽걸이 히터 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.WallHeater.Returns": {
+      "en": "What a Wall Heater gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除壁挂电暖器时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "벽걸이 히터를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.WallHeater.CraftLevel": {
+      "en": "The Production level you need to craft the Wall Heater. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作壁挂电暖器需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "벽걸이 히터를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "CozyCabin.config.WallHeater.ShopPrice": {
+      "en": "What the furniture shops ask for a Wall Heater before the disaster. The Sofa costs 20 there.",
+      "zh": "灾难前家具店卖壁挂电暖器的价格。沙发在那里卖 20。",
+      "text": "재난 전 가구 상점에서 벽걸이 히터를 파는 가격입니다. 그곳의 소파는 20입니다."
+    },
+    "CozyCabin.config.WallHeater.ShopStock": {
+      "en": "How many Wall Heaters each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件壁挂电暖器出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 벽걸이 히터의 수입니다. 소파와 요가 매트를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    },
+    "CozyCabin.config.RockingChair.RelaxMinutes": {
+      "en": "How long one Relax in the Rocking Chair takes, in minutes of game time.",
+      "zh": "在摇椅上放松一次要多久，按游戏内的分钟算。",
+      "text": "흔들의자에서 한 번 휴식하는 데 걸리는 시간입니다. 게임 시간으로 분 단위입니다."
+    },
+    "CozyCabin.config.RockingChair.RelaxMorale": {
+      "en": "How much Morale you get when you finish a Relax in the Rocking Chair.",
+      "zh": "在摇椅上放松完增加多少心态。",
+      "text": "흔들의자에서 휴식을 마치면 얻는 사기입니다."
+    },
+    "CozyCabin.config.RockingChair.RelaxStamina": {
+      "en": "How much Stamina you get when you finish a Relax in the Rocking Chair.",
+      "zh": "在摇椅上放松完恢复多少体力。",
+      "text": "흔들의자에서 휴식을 마치면 얻는 스태미나입니다."
+    },
+    "CozyCabin.config.RockingChair.RelaxPerDay": {
+      "en": "How many times a day you can Relax in a Rocking Chair. Every Rocking Chair you own shares this count. 0 means no limit.",
+      "zh": "每天可以在摇椅上放松几次。所有摇椅共用这个次数。0 表示不限次数。",
+      "text": "하루에 흔들의자에서 휴식할 수 있는 횟수입니다. 가진 흔들의자가 모두 이 횟수를 함께 씁니다. 0이면 제한이 없습니다."
+    },
+    "CozyCabin.config.RockingChair.Materials": {
+      "en": "What crafting a Rocking Chair Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作摇椅包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "흔들의자 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.RockingChair.Returns": {
+      "en": "What a Rocking Chair gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除摇椅时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "흔들의자를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.RockingChair.CraftLevel": {
+      "en": "The Production level you need to craft the Rocking Chair. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作摇椅需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "흔들의자를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "CozyCabin.config.RockingChair.ShopPrice": {
+      "en": "What the furniture shops ask for a Rocking Chair before the disaster. The Sofa costs 20 there.",
+      "zh": "灾难前家具店卖摇椅的价格。沙发在那里卖 20。",
+      "text": "재난 전 가구 상점에서 흔들의자를 파는 가격입니다. 그곳의 소파는 20입니다."
+    },
+    "CozyCabin.config.RockingChair.ShopStock": {
+      "en": "How many Rocking Chairs each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件摇椅出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 흔들의자의 수입니다. 소파와 요가 매트를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    },
+    "CozyCabin.config.LogSofa.RelaxMinutes": {
+      "en": "How long one Relax in the Log Sofa takes, in minutes of game time.",
+      "zh": "在原木沙发上放松一次要多久，按游戏内的分钟算。",
+      "text": "통나무 소파에서 한 번 휴식하는 데 걸리는 시간입니다. 게임 시간으로 분 단위입니다."
+    },
+    "CozyCabin.config.LogSofa.RelaxMorale": {
+      "en": "How much Morale you get when you finish a Relax in the Log Sofa.",
+      "zh": "在原木沙发上放松完增加多少心态。",
+      "text": "통나무 소파에서 휴식을 마치면 얻는 사기입니다."
+    },
+    "CozyCabin.config.LogSofa.RelaxStamina": {
+      "en": "How much Stamina you get when you finish a Relax in the Log Sofa.",
+      "zh": "在原木沙发上放松完恢复多少体力。",
+      "text": "통나무 소파에서 휴식을 마치면 얻는 스태미나입니다."
+    },
+    "CozyCabin.config.LogSofa.RelaxPerDay": {
+      "en": "How many times a day you can Relax in a Log Sofa. Every Log Sofa you own shares this count. 0 means no limit.",
+      "zh": "每天可以在原木沙发上放松几次。所有原木沙发共用这个次数。0 表示不限次数。",
+      "text": "하루에 통나무 소파에서 휴식할 수 있는 횟수입니다. 가진 통나무 소파가 모두 이 횟수를 함께 씁니다. 0이면 제한이 없습니다."
+    },
+    "CozyCabin.config.LogSofa.NapStamina": {
+      "en": "How much Stamina each half hour of a Nap on the Log Sofa gives. The Sofa gives 6.",
+      "zh": "在原木沙发上小睡时，每半小时恢复多少体力。沙发是 6。",
+      "text": "통나무 소파에서 낮잠을 잘 때 30분마다 얻는 스태미나입니다. 소파는 6입니다."
+    },
+    "CozyCabin.config.LogSofa.Materials": {
+      "en": "What crafting a Log Sofa Package takes, written as item id:count pairs split by commas. Up to 7 different items, up to 99 of each. A list the game cannot use (an unknown item, a dye, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作原木沙发包裹所需的材料，写成「物品id:数量」，用逗号隔开。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在、含有染料，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "통나무 소파 패키지를 제작하는 데 드는 재료입니다. 아이템 id:개수 쌍을 쉼표로 구분해 씁니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 게임이 쓸 수 없는 목록(없는 아이템, 염료, 다른 레시피와 같은 재료)이면 기본값을 쓰고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.LogSofa.Returns": {
+      "en": "What a Log Sofa gives back when you take it down, written like Materials. Left blank, it gives back the share of its materials set by ReturnPercent (under Dismantle). none gives nothing back. A list gives back exactly what it names, and it can name any items. Up to 7 different items, up to 99 of each. If the list cannot be read or names an item that does not exist, the piece gives back the ReturnPercent share instead, and LogOutput.log says why.",
+      "zh": "拆除原木沙发时返还的物品，写法和 Materials 一样。留空时按 Dismantle 下的 ReturnPercent 返还一部分材料。写 none 什么都不返还。写清单就照清单返还，可以是任何物品。最多 7 种物品，每种最多 99 个。清单无法读取或里面有不存在的物品时，会改按 ReturnPercent 返还，原因写在 LogOutput.log 里。",
+      "text": "통나무 소파를 해체할 때 돌려받는 것입니다. Materials와 같은 형식으로 씁니다. 비워 두면 재료를 ReturnPercent(Dismantle 섹션) 비율만큼 돌려줍니다. none이면 아무것도 돌려주지 않습니다. 목록을 쓰면 정확히 그대로 돌려주며, 어떤 아이템이든 쓸 수 있습니다. 서로 다른 아이템 7개까지, 각각 99개까지 쓸 수 있습니다. 목록을 읽을 수 없거나 없는 아이템이 있으면 대신 ReturnPercent 비율로 돌려주고, 이유는 LogOutput.log에 나옵니다."
+    },
+    "CozyCabin.config.LogSofa.CraftLevel": {
+      "en": "The Production level you need to craft the Log Sofa. Its recipe shows at the workbench once you reach it.",
+      "zh": "制作原木沙发需要的生产等级。达到后配方就会出现在工作台。",
+      "text": "통나무 소파를 제작하는 데 필요한 생산 레벨입니다. 이 레벨이 되면 작업대에 레시피가 나옵니다."
+    },
+    "CozyCabin.config.LogSofa.ShopPrice": {
+      "en": "What the furniture shops ask for a Log Sofa before the disaster. The Sofa costs 20 there.",
+      "zh": "灾难前家具店卖原木沙发的价格。沙发在那里卖 20。",
+      "text": "재난 전 가구 상점에서 통나무 소파를 파는 가격입니다. 그곳의 소파는 20입니다."
+    },
+    "CozyCabin.config.LogSofa.ShopStock": {
+      "en": "How many Log Sofas each furniture shop has for sale before the disaster. These are the shops that sell the Sofa and the Yoga Mat. 0 takes them off the shelves. If a shop already has more than this, its stock drops to this number. Pieces you already bought stay yours.",
+      "zh": "灾难前每家家具店有几件原木沙发出售，也就是出售沙发和瑜伽垫的那些商店。0 表示不卖。商店已有的存货比这个数多时，会减到这个数。已经买下的不受影响。",
+      "text": "재난 전 가구 상점마다 파는 통나무 소파의 수입니다. 소파와 요가 매트를 파는 상점들입니다. 0이면 팔지 않습니다. 상점에 이미 이보다 많이 있으면 재고가 이 수로 줄어듭니다. 이미 산 가구는 그대로 남습니다."
+    }
+  }
+}

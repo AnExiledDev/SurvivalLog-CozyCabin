@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Now in Korean, Japanese, Russian and French too. These are machine translations.
+- Made for Survival Log 1.3.25706.
+
 ## 0.1.1
 
 - Made for Survival Log 1.2.25264.
