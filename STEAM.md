@@ -14,7 +14,7 @@ Description (Steam BBCode):
 [*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.55.0 or later, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]Floor Plan[/url] 0.8.5 or later. Mod Manager also lets you change the settings in game. Floor Plan lets you put the Fur Rug anywhere on the floor.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] installs this mod when you subscribe and removes it when you unsubscribe. Before you unsubscribe, read Uninstall below.[/*]
-[*]Made for Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
+[*]Made for Survival Log 1.3.26018. A game update can break it until the mod is updated.[/*]
 [/list]
 
 Cozy Cabin adds a stone fireplace, a wall heater, a rocking chair, a log sofa and a fur rug to buy or craft.
@@ -55,7 +55,7 @@ For bugs, send BepInEx\LogOutput.log.
 [*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.55.0 或更高版本、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本和[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]户型规划（Floor Plan）[/url] 0.8.5 或更高版本。Mod Manager 还可以让你在游戏里修改设置。装了户型规划，毛皮地毯可以放在地面任意位置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 会在你订阅时自动安装本模组，取消订阅时自动移除。取消订阅前，请先看下面的「卸载」。[/*]
-[*]适用于 Survival Log 1.3.25706。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]适用于 Survival Log 1.3.26018。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 木屋暖居新增石砌壁炉、壁挂电暖器、摇椅、原木沙发和毛皮地毯，可以购买或制作。
