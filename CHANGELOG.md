@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- New: all five pieces have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.
+- Needs Exiled's Toolkit 0.55.0 or newer.
+
 ## 0.2.1
 
 - Adds the Fur Rug, to buy or craft in 8 colors. You can walk over it. With Floor Plan 0.8.5 or newer you can put it anywhere on the floor.
