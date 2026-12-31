@@ -1,6 +1,6 @@
 Title: Cozy Cabin (BepInEx mod)
 Preview: images/cozy-cabin-steam.png
-Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
+Required items: Exiled's Toolkit (3857695440), Mod Manager (3857707463) and Floor Plan (3861108391).
 
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
@@ -11,7 +11,7 @@ Description (Steam BBCode):
 [h2]Before you subscribe[/h2]
 [list]
 [*]This is a BepInEx mod. Install BepInEx 6 first with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972]this guide[/url]. The game's mod menu can't load it.[/*]
-[*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.50.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later. Mod Manager also lets you change the settings in game.[/*]
+[*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.50.0 or later, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]Floor Plan[/url] 0.8.0 or later. Mod Manager also lets you change the settings in game. Floor Plan lets you put the Fur Rug anywhere on the floor.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] installs this mod when you subscribe and removes it when you unsubscribe. Before you unsubscribe, read Uninstall below.[/*]
 [*]Made for Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
@@ -25,7 +25,7 @@ Cozy Cabin adds a stone fireplace, a wall heater, a rocking chair, a log sofa an
 [*][b]Wall Heater:[/b] An electric heater that hangs on a wall spot, so it takes no floor space.[/*]
 [*][b]Rocking Chair:[/b] Relax in it for Morale and Stamina. It rocks while you sit.[/*]
 [*][b]Log Sofa:[/b] Relax or nap on it. A nap gives a little more Stamina than one on a Sofa.[/*]
-[*][b]Fur Rug:[/b] A thick rug you can walk over.[/*]
+[*][b]Fur Rug:[/b] A thick rug you can put anywhere on the floor and walk over.[/*]
 [*][b]Craft or buy:[/b] Craft them at the workbench once you reach the Production level, or buy them before the disaster in the furniture shops that sell the Sofa.[/*]
 [*][b]Dye them:[/b] Every piece except the fireplace comes in the game's 8 colors.[/*]
 [*][b]Fully configurable:[/b] Heat, power, fuel use, Morale, Stamina, materials, refunds, Production level, shop price and stock.[/*]
@@ -51,13 +51,13 @@ For bugs, send BepInEx\LogOutput.log.
 [h2]简体中文[/h2]
 [list]
 [*]这是一个 BepInEx 模组。请先按[url=https://sldb.core-directive.com/zh/mods/install/]这篇教程[/url]安装 BepInEx 6。游戏的模组菜单无法加载它。[/*]
-[*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.50.0 或更高版本和 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本。Mod Manager 还可以让你在游戏里修改设置。[/*]
+[*]还需要 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.50.0 或更高版本、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 或更高版本和[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861108391]户型规划（Floor Plan）[/url] 0.8.0 或更高版本。Mod Manager 还可以让你在游戏里修改设置。装了户型规划，毛皮地毯可以放在地面任意位置。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 会在你订阅时自动安装本模组，取消订阅时自动移除。取消订阅前，请先看下面的「卸载」。[/*]
 [*]适用于 Survival Log 1.3.25706。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
-木屋暖居新增石砌壁炉、壁挂电暖器、摇椅和原木沙发，可以购买或制作。
+木屋暖居新增石砌壁炉、壁挂电暖器、摇椅、原木沙发和毛皮地毯，可以购买或制作。
 
 [h2]主要功能[/h2]
 [list]
@@ -65,6 +65,7 @@ For bugs, send BepInEx\LogOutput.log.
 [*][b]壁挂电暖器：[/b]挂在墙面位上的电暖器，不占地面。[/*]
 [*][b]摇椅：[/b]坐上去放松能增加心态、恢复精力，坐着时椅子会轻轻摇晃。[/*]
 [*][b]原木沙发：[/b]可以放松或小睡。小睡恢复的精力比沙发多一点。[/*]
+[*][b]毛皮地毯：[/b]厚厚的地毯，可以放在地面任意位置，人可以从上面走过。[/*]
 [*][b]制作或购买：[/b]达到对应的生产等级后可以在工作台制作，也能在灾难前卖沙发的家具店买到。[/*]
 [*][b]可以染色：[/b]除了壁炉，其他家具都有游戏里的 8 种颜色。[/*]
 [*][b]全部可调：[/b]供暖、耗电、燃料消耗、心态、精力、材料、拆除返还、生产等级、商店价格和库存都能设置。[/*]
@@ -78,6 +79,6 @@ For bugs, send BepInEx\LogOutput.log.
 游戏会把每件家具存成普通家具，所以移除本模组后存档仍能读取。但背包和储物里的本模组包裹会丢失，所以请先这样做：
 [olist]
 [*]在「模组」界面或配置文件里打开 UninstallPrep。[/*]
-[*]读取存档。石砌壁炉包裹会变成暖炉包裹，壁挂电暖器包裹变成电暖器包裹，摇椅和原木沙发包裹变成沙发包裹。[/*]
+[*]读取存档。石砌壁炉包裹会变成暖炉包裹，壁挂电暖器包裹变成电暖器包裹，摇椅和原木沙发包裹变成沙发包裹，毛皮地毯包裹变成瑜伽垫包裹。[/*]
 [*]存档。每个想保留的存档都这样做一遍，然后退出游戏，从 BepInEx\plugins 中删除 CozyCabin.dll。[/*]
 [/olist]
