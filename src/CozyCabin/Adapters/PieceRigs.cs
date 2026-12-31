@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using ExiledToolkit.Game;
 using GameCore.HotUpdate.Battle.Logic;
 using GameCore.HotUpdate.Battle.Show;
@@ -194,7 +195,8 @@ internal static class PieceRigs
 
         public Glow(Transform body)
         {
-            _renderers = body.GetComponentsInChildren<MeshRenderer>(true);
+            // A Christmas look's lights shine on their own. Exiled's Toolkit names the meshes it adds this way.
+            _renderers = body.GetComponentsInChildren<MeshRenderer>(true).Where(renderer => !renderer.name.Contains("_xmas", StringComparison.Ordinal)).ToArray();
             _light = body.Find(PieceEffects.PieceLight) is { } light && light != null ? light.GetComponent<Light>() : null;
         }
 
