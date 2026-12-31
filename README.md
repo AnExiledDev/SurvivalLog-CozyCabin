@@ -37,7 +37,7 @@ These are the default settings, and you can change every number.
 
 ## Where they go
 
-The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. With Floor Plan 0.8.0 or newer you can put the rug anywhere on the floor.
+The Wall Heater hangs on a wall spot. The Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. With Floor Plan 0.8.5 or newer you can put the rug anywhere on the floor.
 
 ## Getting them
 
@@ -89,7 +89,7 @@ The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish
 - BepInEx for Survival Log.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.50.0 or newer. Cozy Cabin does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. What each piece is made from and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.
-- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.0 or newer. With it, you can put the Fur Rug anywhere on the floor.
+- Optional: [Floor Plan](https://www.nexusmods.com/survivallog/mods/158) 0.8.5 or newer. With it, you can put the Fur Rug anywhere on the floor.
 
 ## Install
 

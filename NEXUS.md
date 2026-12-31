@@ -29,7 +29,7 @@ Cozy Cabin adds a set of cabin furniture to Survival Log. Two of the pieces heat
 Heaters in the same room add up. They work indoors, in the sunroom and in the basement.
 
 [size=5]Where they go[/size]
-The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. With Floor Plan 0.8.0 or newer you can put the rug anywhere on the floor.
+The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot. The Stone Fireplace, the Log Sofa and the Fur Rug each take a medium floor spot, like a Sofa. With Floor Plan 0.8.5 or newer you can put the rug anywhere on the floor.
 
 [center][img]https://sldb.core-directive.com/img/mods-banner.jpg[/img]
 [size=4][url=https://www.nexusmods.com/survivallog/mods/73]Get Mod Manager[/url] to set up all your mods in game  |  [url=https://sldb.core-directive.com/en/]Open the Survival Log wiki[/url] for items, recipes and maps[/size][/center]
@@ -40,7 +40,7 @@ The Wall Heater hangs on a wall spot and the Rocking Chair goes on a small spot.
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.50.0 or newer. Cozy Cabin does not load without it. It applies settings changed on the Mod Manager's Mods screen without a restart.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. What each piece is made from and what it gives back when taken down show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.[/*]
-[*]Optional: [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.8.0 or newer. With it, you can put the Fur Rug anywhere on the floor.[/*]
+[*]Optional: [url=https://www.nexusmods.com/survivallog/mods/158]Floor Plan[/url] 0.8.5 or newer. With it, you can put the Fur Rug anywhere on the floor.[/*]
 [/list]
 
 [size=5]Installation[/size]
@@ -90,7 +90,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-CozyCabin
 同一房间的供暖效果会叠加。取暖设备在室内、阳光房和地下室有效。
 
 [size=5]放在哪里[/size]
-壁挂电暖器挂在墙面位，摇椅放在小型位。石砌壁炉、原木沙发和毛皮地毯各占一个中型位，和沙发一样。装有户型规划 0.8.0 或更新版本时，地毯可以放在地面任意位置。
+壁挂电暖器挂在墙面位，摇椅放在小型位。石砌壁炉、原木沙发和毛皮地毯各占一个中型位，和沙发一样。装有户型规划 0.8.5 或更新版本时，地毯可以放在地面任意位置。
 
 [url=https://www.nexusmods.com/survivallog/mods/73]获取 Mod Manager[/url]，在游戏里设置所有模组。[url=https://sldb.core-directive.com/zh/]打开 Survival Log 维基[/url]，物品、配方、地图一查就有。
 
@@ -100,7 +100,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-CozyCabin
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.50.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。每件家具的材料和拆除返还都显示为物品卡片，带物品图片和名称：从列表里挑物品、设好数量即可，不用查物品编号。[/*]
-[*]可选：[url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.8.0 或更新版本。装了它，毛皮地毯可以放在地面任意位置。[/*]
+[*]可选：[url=https://www.nexusmods.com/survivallog/mods/158]户型规划（Floor Plan）[/url] 0.8.5 或更新版本。装了它，毛皮地毯可以放在地面任意位置。[/*]
 [/list]
 
 [size=5]安装[/size]

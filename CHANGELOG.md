@@ -2,7 +2,7 @@
 
 ## 0.2.1
 
-- Adds the Fur Rug, to buy or craft in 8 colors. You can walk over it. With Floor Plan 0.8.0 or newer you can put it anywhere on the floor.
+- Adds the Fur Rug, to buy or craft in 8 colors. You can walk over it. With Floor Plan 0.8.5 or newer you can put it anywhere on the floor.
 - Now in Spanish too. This is a machine translation. For Spanish you need Exiled's Toolkit 0.53.1 or later.
 
 ## 0.1.2
